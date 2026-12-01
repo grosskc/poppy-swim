@@ -8,8 +8,8 @@
     "born": "2016-09-05",
     "profileUrl": "https://myswimapp.com/swimmer/140062",
     "ohioResultsUrl": "https://www.gomotionapp.com/team/czohlsc/page/meets/25-26-sc-scheduleresults",
-    "lastChecked": "2026-11-30T09:58:00-05:00",
-    "lastCheckedLabel": "Nov 30, 2026, 9:58 AM ET",
+    "lastChecked": "2026-12-01T08:05:00-05:00",
+    "lastCheckedLabel": "Dec 1, 2026, 8:05 AM ET",
     "bestTimesAsOf": "2026-11-15",
     "bestTimesAsOfLabel": "Nov 15, 2026",
     "midStatesWindowStart": "2026-09-01",
@@ -27,8 +27,8 @@
       "metric": "MySwimApp Power Score",
       "source": "MySwimApp"
     },
-    "meetsAsOf": "2026-11-27T07:55:00-05:00",
-    "meetsAsOfLabel": "Nov 27, 2026, 7:55 AM ET"
+    "meetsAsOf": "2026-12-01T08:05:00-05:00",
+    "meetsAsOfLabel": "Dec 1, 2026, 8:05 AM ET"
   },
   "eventCatalog": {
     "scy": [
@@ -1725,7 +1725,7 @@
     },
     {
       "id": "cmuwxawbe0fas0yok1m1fqbu3",
-      "name": "Virtual Distance Challenge",
+      "name": "2026 OH VDC SW Dayton WAVE (Virtual Distance Challenge)",
       "datesLabel": "Sun, Dec 20, 2026",
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
@@ -1738,13 +1738,13 @@
       "sessions": [],
       "eligibility": null,
       "entry": {
-        "open": false,
-        "deadline": null,
-        "deadlineLabel": null
+        "open": true,
+        "deadline": "2026-12-11T23:59:00-05:00",
+        "deadlineLabel": "Fri, Dec 11, 2026, 11:59 PM"
       },
       "poppy": {
-        "status": "info_only",
-        "statusLabel": "Info only — signup not open yet"
+        "status": "not_declared",
+        "statusLabel": "Entries open — Poppy not declared yet (Kevin/Mandy decide with the coach)"
       },
       "links": [
         {
