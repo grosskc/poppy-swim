@@ -50,6 +50,6 @@ On an iPhone, open [the install page](https://grosskc.github.io/poppy-swim/widge
 
 ## Practice calendar
 
-A subscribed calendar lists her weekly Blue Group practices (no default alert; set one in the Calendar app if you want one). On an iPhone, open [the calendar page](https://grosskc.github.io/poppy-swim/calendar/) and tap **Add to iPhone Calendar**, then **Subscribe**. Or use Settings > Calendar > Accounts > Add Subscribed Calendar and paste `https://grosskc.github.io/poppy-swim/practices.ics`.
+A subscribed calendar lists her weekly Blue Group practices and meet events (no default alert; set one in the Calendar app if you want one). On an iPhone, open [the calendar page](https://grosskc.github.io/poppy-swim/calendar/) and tap **Add to iPhone Calendar**, then **Subscribe**. Or use Settings > Calendar > Accounts > Add Subscribed Calendar and paste `https://grosskc.github.io/poppy-swim/practices.ics`.
 
-The feed is generated from the `practices` section of `data.json` by `scripts/build_calendar.py`. After a schedule change, run that script and publish the new `practices.ics` so subscribed phones pick it up. Posted cancellations are omitted from the calendar. Meets are not included in this feed.
+The feed is generated from the `practices` and `meets` sections of `data.json` by `scripts/build_calendar.py`. After a schedule or meet change, run that script and publish the new `practices.ics` so subscribed phones pick it up. Posted cancellations are omitted from the calendar.

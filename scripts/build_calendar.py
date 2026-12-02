@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Generate practices.ics from data.json for the Poppy Swim practice calendar.
+"""Generate practices.ics from data.json for the Poppy Swim calendar.
 
-Source of truth is data.json (the practices section). After editing that
-section, run this script so GitHub Pages serves a matching feed:
+Source of truth is data.json. After editing the practices or meets
+sections, run this script so GitHub Pages serves a matching feed:
 
     python3 scripts/build_calendar.py
 
@@ -14,15 +14,17 @@ and the HTTPS copy is
 
     https://grosskc.github.io/poppy-swim/practices.ics
 
-Do not hand-edit practices.ics. Meets are not included in this feed: most
-upcoming meets still lack session times or a firm entry, so mixing them with
-the weekly practice series would clutter the calendar.
+Do not hand-edit practices.ics. The feed includes the weekly Blue Group
+practice series plus upcoming meets and meets from the last 60 days
+(info-only meets with no dates are omitted). Open entry deadlines for
+meets Poppy is not entered in yet are included as separate events.
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -41,7 +43,13 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "data.json"
 OUT_PATH = ROOT / "practices.ics"
 CAL_URL = "https://grosskc.github.io/poppy-swim/practices.ics"
+DASHBOARD_URL = "https://grosskc.github.io/poppy-swim/"
 UID_HOST = "poppy-swim.grosskc.github.io"
+MEET_UID_HOST = "poppy-swim"
+MEET_LOOKBACK_DAYS = 60
+MEET_DURATION = timedelta(hours=4)
+ENTERED_STATUSES = {"entered", "swam", "declared", "in"}
+SKIP_DEADLINE_STATUSES = {"not_eligible", "info_only", *ENTERED_STATUSES}
 
 WEEKDAYS = {
     "monday": 0,
@@ -291,6 +299,447 @@ def make_one_off_event(
     return event
 
 
+def meet_uid(meet_id: str, suffix: str | None = None) -> str:
+    base = f"meet-{meet_id}"
+    if suffix:
+        base = f"{base}-{suffix}"
+    return f"{base}@{MEET_UID_HOST}"
+
+
+def first_clock(value: str | None) -> str | None:
+    """Return the first wall-clock time in a string such as '8:15 AM' or '11:15–12:10 PM'."""
+    if not value:
+        return None
+    text = str(value).strip()
+    match = re.search(r"(\d{1,2}(?::\d{2})?)\s*(AM|PM)?", text, re.I)
+    if not match:
+        return None
+    clock = match.group(1)
+    meridian = match.group(2)
+    if not meridian:
+        later = re.search(r"\b(AM|PM)\b", text[match.end() :], re.I)
+        if later:
+            meridian = later.group(1)
+    if meridian:
+        return f"{clock} {meridian.upper()}"
+    return clock
+
+
+def parse_deadline_value(value) -> datetime | date | None:
+    if not value:
+        return None
+    text = str(value).strip()
+    if not text:
+        return None
+    if "T" in text:
+        instant = datetime.fromisoformat(text)
+        if instant.tzinfo is None:
+            instant = instant.replace(tzinfo=ET)
+        return instant.astimezone(ET)
+    try:
+        return parse_iso_date(text)
+    except ValueError:
+        return None
+
+
+def meet_dates(meet: dict) -> tuple[date, date] | None:
+    start_raw = meet.get("startDate")
+    end_raw = meet.get("endDate") or start_raw
+    start_raw = start_raw or end_raw
+    if not start_raw or not end_raw:
+        return None
+    try:
+        start = parse_iso_date(start_raw)
+        end = parse_iso_date(end_raw)
+    except ValueError:
+        return None
+    if end < start:
+        end = start
+    return start, end
+
+
+def meet_in_window(meet: dict, today: date, lookback: int = MEET_LOOKBACK_DAYS) -> bool:
+    if (meet.get("poppy") or {}).get("status") == "info_only" and not meet_dates(meet):
+        return False
+    span = meet_dates(meet)
+    if not span:
+        return False
+    _start, end = span
+    return end >= today - timedelta(days=lookback)
+
+
+def venue_location(meet: dict) -> str:
+    venue = meet.get("venue") or {}
+    if not isinstance(venue, dict):
+        return ""
+    return location_line({"name": venue.get("name") or "", "address": venue.get("address")})
+
+
+def session_start_clock(session: dict) -> str | None:
+    return first_clock(session.get("deckOpens")) or first_clock(session.get("warmup")) or first_clock(session.get("start"))
+
+
+def timed_session_start(meet: dict) -> datetime | None:
+    """If every session with a clock time falls on one date, return the earliest start."""
+    starts: list[datetime] = []
+    dates: set[date] = set()
+    for session in meet.get("sessions") or []:
+        clock = session_start_clock(session)
+        if not clock:
+            continue
+        raw_day = session.get("date") or meet.get("startDate")
+        if not raw_day:
+            continue
+        try:
+            day = parse_iso_date(raw_day)
+        except ValueError:
+            continue
+        dates.add(day)
+        starts.append(local_dt(day, clock))
+    if not starts or len(dates) != 1:
+        return None
+    return min(starts)
+
+
+def event_number_lookup(meet: dict) -> dict[str, str]:
+    mapping: dict[str, str] = {}
+    for offered in meet.get("offeredEvents") or []:
+        name = (offered.get("name") or "").strip().lower()
+        number = offered.get("number")
+        if name and number not in (None, ""):
+            mapping[name] = str(number)
+    for row in meet.get("entries") or []:
+        name = (row.get("name") or "").strip().lower()
+        number = row.get("eventNumber")
+        if name and number not in (None, "") and name not in mapping:
+            mapping[name] = str(number)
+    return mapping
+
+
+def format_event_item(item: str, numbers: dict[str, str]) -> str:
+    text = str(item).strip()
+    if not text:
+        return text
+    # Keep an already-present event number such as "(111)" or "Ev 111".
+    # Do not treat the distance in "100 Breast" as an event number.
+    if re.search(r"\((?:ev(?:ent)?\.?\s*)?\d{1,4}\)|\bev(?:ent)?\.?\s*\d{1,4}\b", text, re.I):
+        return text
+    number = numbers.get(text.lower())
+    if number:
+        return f"{text} ({number})"
+    return text
+
+
+def declared_event_lines(meet: dict) -> list[str]:
+    poppy = meet.get("poppy") or {}
+    numbers = event_number_lookup(meet)
+    lines = []
+    events = poppy.get("events") or []
+    for group in events:
+        items = [format_event_item(item, numbers) for item in (group.get("items") or []) if item]
+        if not items:
+            continue
+        session = (group.get("session") or "").strip()
+        if session:
+            lines.append(f"{session}: {', '.join(items)}")
+        else:
+            lines.append(", ".join(items))
+    relay_note = (poppy.get("relayNote") or "").strip()
+    if relay_note:
+        lines.append(relay_note)
+    elif poppy.get("relaysChecked") is False and events:
+        lines.append("Relays still need coach approval.")
+    return lines
+
+
+def ehls_lines(meet: dict) -> list[str]:
+    rows = meet.get("entries") or []
+    if not rows:
+        return []
+    lines = ["Heat / lane:"]
+    current_key = None
+    for row in rows:
+        key = (row.get("dayLabel") or row.get("date") or "", row.get("session") or "")
+        if key != current_key:
+            current_key = key
+            head = " · ".join(part for part in key if part)
+            if head:
+                lines.append(head)
+        number = row.get("eventNumber")
+        name = row.get("name") or "Event"
+        ev = f"{name} ({number})" if number not in (None, "") else name
+        bits = [ev]
+        if row.get("heat") not in (None, ""):
+            bits.append(f"Heat {row['heat']}")
+        if row.get("lane") not in (None, ""):
+            bits.append(f"Lane {row['lane']}")
+        if row.get("status"):
+            bits.append(str(row["status"]))
+        lines.append(", ".join(bits))
+    return lines
+
+
+def session_time_lines(meet: dict) -> list[str]:
+    lines = []
+    for session in meet.get("sessions") or []:
+        bits = []
+        if session.get("label"):
+            bits.append(session["label"])
+        if session.get("date"):
+            bits.append(session["date"])
+        if session.get("deckOpens"):
+            bits.append(f"Deck opens {session['deckOpens']}")
+        if session.get("warmup"):
+            bits.append(f"Warm-up {session['warmup']}")
+        if session.get("start"):
+            bits.append(f"Start {session['start']}")
+        if session.get("notes"):
+            bits.append(session["notes"])
+        if bits:
+            lines.append(" · ".join(str(bit) for bit in bits))
+    return lines
+
+
+def meet_description(meet: dict, *, estimated_end: bool = False) -> str:
+    poppy = meet.get("poppy") or {}
+    entry = meet.get("entry") or {}
+    paragraphs: list[str] = []
+
+    status = (poppy.get("statusLabel") or poppy.get("status") or "").strip()
+    if status:
+        paragraphs.append(status)
+
+    declared = declared_event_lines(meet)
+    if declared:
+        paragraphs.append("Events: " + " ".join(declared) if len(declared) == 1 and ":" not in declared[0] else "Events:\n" + "\n".join(declared))
+
+    ehls = ehls_lines(meet)
+    if ehls:
+        paragraphs.append("\n".join(ehls))
+
+    times = session_time_lines(meet)
+    if times:
+        paragraphs.append("Session times:\n" + "\n".join(times))
+    if estimated_end:
+        paragraphs.append("The end time is estimated.")
+
+    deadline_bits = []
+    if entry.get("deadlineLabel"):
+        deadline_bits.append(entry["deadlineLabel"])
+    elif entry.get("deadline"):
+        deadline_bits.append(str(entry["deadline"]))
+    if entry.get("hostDeadlineLabel"):
+        deadline_bits.append(entry["hostDeadlineLabel"])
+    if deadline_bits:
+        paragraphs.append("Entry deadline: " + "; ".join(deadline_bits) + ".")
+    if entry.get("fee"):
+        paragraphs.append("Fee: " + str(entry["fee"]).rstrip(".") + ".")
+    if entry.get("maxEventsLabel"):
+        paragraphs.append(entry["maxEventsLabel"].rstrip(".") + ".")
+
+    flags = meet.get("flags") or []
+    if flags:
+        paragraphs.append("Note: " + "; ".join(str(flag) for flag in flags) + ".")
+    if meet.get("notes"):
+        paragraphs.append(str(meet["notes"]).rstrip(".") + ".")
+
+    link_lines = []
+    for link in meet.get("links") or []:
+        label = (link.get("label") or "Link").strip()
+        url = (link.get("url") or "").strip()
+        if url:
+            link_lines.append(f"{label}: {url}")
+    link_lines.append(f"Family dashboard: {DASHBOARD_URL}")
+    paragraphs.append("\n".join(link_lines))
+    return "\n\n".join(part for part in paragraphs if part)
+
+
+def add_all_day(event: Event, start: date, end: date) -> None:
+    event.add("dtstart", start)
+    event.add("dtend", end + timedelta(days=1))
+
+
+def event_fingerprint(event: Event) -> str:
+    def norm(field: str) -> str:
+        value = event.get(field)
+        if value is None:
+            return ""
+        raw = value.dt if hasattr(value, "dt") else value
+        return str(raw)
+
+    return "\n".join(
+        [
+            norm("summary"),
+            norm("location"),
+            norm("dtstart"),
+            norm("dtend"),
+            norm("description"),
+            norm("url"),
+        ]
+    )
+
+
+def load_prior_meet_state(path: Path) -> dict[str, tuple[int, datetime | None, str]]:
+    if not path.exists():
+        return {}
+    try:
+        cal = Calendar.from_ical(path.read_bytes())
+    except Exception:
+        return {}
+    state: dict[str, tuple[int, datetime | None, str]] = {}
+    for component in cal.walk("VEVENT"):
+        uid = str(component.get("uid") or "")
+        if not uid.startswith("meet-"):
+            continue
+        sequence = int(component.get("sequence") or 0)
+        stamp = component.decoded("dtstamp") if component.get("dtstamp") else None
+        state[uid] = (sequence, stamp, event_fingerprint(component))
+    return state
+
+
+def apply_meet_sequence(event: Event, prior: dict, generated_at: datetime) -> None:
+    uid = str(event.get("uid"))
+    fingerprint = event_fingerprint(event)
+    if uid in prior:
+        sequence, stamp, old = prior[uid]
+        if old == fingerprint:
+            event["sequence"] = sequence
+            if stamp is not None:
+                event["dtstamp"] = stamp
+            return
+        event["sequence"] = sequence + 1
+        event["dtstamp"] = generated_at
+        return
+    event["sequence"] = 0
+
+
+def meet_url(meet: dict) -> str:
+    for link in meet.get("links") or []:
+        url = (link.get("url") or "").strip()
+        label = (link.get("label") or "").lower()
+        if url and "captyn meet" in label:
+            return url
+    for link in meet.get("links") or []:
+        url = (link.get("url") or "").strip()
+        if url:
+            return url
+    return DASHBOARD_URL
+
+
+def make_meet_event(meet: dict, generated_at: datetime) -> Event | None:
+    span = meet_dates(meet)
+    if not span:
+        return None
+    start, end = span
+    event = Event()
+    event.add("uid", meet_uid(str(meet.get("id") or meet.get("name") or "unknown")))
+    event.add("dtstamp", generated_at)
+    timed_start = timed_session_start(meet)
+    estimated_end = False
+    if timed_start is not None and start == end:
+        add_local(event, "dtstart", timed_start)
+        add_local(event, "dtend", timed_start + MEET_DURATION)
+        estimated_end = True
+    else:
+        add_all_day(event, start, end)
+    event.add("summary", f"Poppy meet: {meet.get('name') or 'Meet'}")
+    location = venue_location(meet)
+    if location:
+        event.add("location", location)
+    event.add("description", meet_description(meet, estimated_end=estimated_end))
+    event.add("url", meet_url(meet))
+    event.add("transp", "OPAQUE")
+    event.add("status", "CONFIRMED")
+    event.add("class", "PUBLIC")
+    event.add("sequence", 0)
+    event.add("categories", "Meet")
+    return event
+
+
+def should_emit_deadline(meet: dict, today: date, now: datetime) -> bool:
+    entry = meet.get("entry") or {}
+    if not entry.get("open"):
+        return False
+    status = ((meet.get("poppy") or {}).get("status") or "").strip().lower()
+    if status in SKIP_DEADLINE_STATUSES:
+        return False
+    deadline = parse_deadline_value(entry.get("deadline"))
+    if deadline is None:
+        return False
+    if isinstance(deadline, datetime):
+        return deadline >= now
+    return deadline >= today
+
+
+def make_deadline_event(meet: dict, generated_at: datetime) -> Event | None:
+    entry = meet.get("entry") or {}
+    deadline = parse_deadline_value(entry.get("deadline"))
+    if deadline is None:
+        return None
+    event = Event()
+    event.add("uid", meet_uid(str(meet.get("id") or meet.get("name") or "unknown"), "deadline"))
+    event.add("dtstamp", generated_at)
+    if isinstance(deadline, datetime):
+        instant = deadline.astimezone(ET).replace(second=0, microsecond=0)
+        # Prefer a clean 30-minute block ending on the hour when the
+        # deadline is 11:59 PM (or any :59).
+        if instant.minute >= 45:
+            start = instant.replace(minute=30)
+            end = (instant + timedelta(days=1)).replace(hour=0, minute=0)
+        else:
+            end = instant
+            start = end - timedelta(minutes=30)
+            if start.date() != end.date():
+                start = end.replace(hour=0, minute=0)
+        add_local(event, "dtstart", start)
+        add_local(event, "dtend", end)
+        event.add("transp", "TRANSPARENT")
+    else:
+        add_all_day(event, deadline, deadline)
+        event.add("transp", "TRANSPARENT")
+    name = meet.get("name") or "Meet"
+    event.add("summary", f"Poppy meet entry deadline: {name}")
+    location = venue_location(meet)
+    if location:
+        event.add("location", location)
+    bits = [
+        (meet.get("poppy") or {}).get("statusLabel") or "Poppy is not entered yet.",
+        (entry.get("deadlineLabel") or f"Deadline {deadline}.").rstrip(".") + ".",
+    ]
+    if entry.get("fee"):
+        bits.append("Fee: " + str(entry["fee"]).rstrip(".") + ".")
+    captyn = meet_url(meet)
+    if captyn and captyn != DASHBOARD_URL:
+        bits.append(f"Captyn meet page: {captyn}")
+    else:
+        bits.append("Captyn: https://daytonraiders.captyn.com")
+    bits.append(f"Family dashboard: {DASHBOARD_URL}")
+    event.add("description", "\n\n".join(bits))
+    event.add("url", captyn if captyn else DASHBOARD_URL)
+    event.add("status", "CONFIRMED")
+    event.add("class", "PUBLIC")
+    event.add("sequence", 0)
+    event.add("categories", "Meet deadline")
+    return event
+
+
+def add_meet_events(cal: Calendar, data: dict, generated_at: datetime, prior: dict) -> None:
+    today = generated_at.astimezone(ET).date()
+    now = generated_at.astimezone(ET)
+    for meet in data.get("meets") or []:
+        if not meet_in_window(meet, today):
+            continue
+        event = make_meet_event(meet, generated_at)
+        if event is not None:
+            apply_meet_sequence(event, prior, generated_at)
+            cal.add_component(event)
+        if should_emit_deadline(meet, today, now):
+            deadline_event = make_deadline_event(meet, generated_at)
+            if deadline_event is not None:
+                apply_meet_sequence(deadline_event, prior, generated_at)
+                cal.add_component(deadline_event)
+
+
 def matching_slot(weekly: list, change: dict) -> dict | None:
     day = parse_iso_date(change["date"])
     weekday = weekday_index(change["weekday"]) if change.get("weekday") is not None else day.weekday()
@@ -303,7 +752,7 @@ def matching_slot(weekly: list, change: dict) -> dict | None:
     return None
 
 
-def build_calendar(data: dict, generated_at: datetime | None = None) -> Calendar:
+def build_calendar(data: dict, generated_at: datetime | None = None, prior_path: Path | None = None) -> Calendar:
     practices = data.get("practices")
     if not practices or not practices.get("weekly"):
         raise SystemExit("data.json is missing practices.weekly")
@@ -322,7 +771,7 @@ def build_calendar(data: dict, generated_at: datetime | None = None) -> Calendar
     cal.add("x-wr-calname", cal_name)
     cal.add(
         "x-wr-caldesc",
-        f"Poppy Gawelek-Gross, Dayton Raiders {group} Group practice schedule.",
+        f"Poppy Gawelek-Gross, Dayton Raiders {group} Group practice schedule and meet events.",
     )
     cal.add("x-wr-timezone", "America/New_York")
     cal.add("url", CAL_URL)
@@ -357,6 +806,10 @@ def build_calendar(data: dict, generated_at: datetime | None = None) -> Calendar
                 add_local(component, "exdate", local_dt(day, slot["start"]))
                 break
         cal.add_component(make_one_off_event(practices, slot, change, generated_at))
+
+    # Meet events are appended after the practice series so existing practice
+    # UIDs and RRULEs stay unchanged.
+    add_meet_events(cal, data, generated_at, load_prior_meet_state(prior_path or OUT_PATH))
 
     return cal
 
@@ -493,12 +946,17 @@ def validate(cal: Calendar, data: dict, weeks: int = 2) -> int:
     if "BEGIN:VALARM" in text:
         problems.append("unexpected VALARM (subscribers set their own alerts)")
 
-    # Confirm TZID is used on DTSTART rather than UTC Z timestamps.
+    # Confirm TZID is used on timed DTSTART values rather than UTC Z timestamps.
+    # All-day meet events use VALUE=DATE and correctly omit TZID.
     for component in cal.walk("VEVENT"):
         dtstart = component.get("dtstart")
-        tzid = dtstart.params.get("TZID") if dtstart is not None else None
-        if tzid != "America/New_York":
-            problems.append(f"DTSTART missing TZID America/New_York: {dtstart}")
+        raw = dtstart.dt if dtstart is not None and hasattr(dtstart, "dt") else None
+        if isinstance(raw, datetime):
+            tzid = dtstart.params.get("TZID") if dtstart is not None else None
+            if tzid != "America/New_York":
+                problems.append(f"DTSTART missing TZID America/New_York: {dtstart}")
+        elif not isinstance(raw, date):
+            problems.append(f"DTSTART is not a date or datetime: {dtstart}")
         if "VALARM" in component:
             problems.append("VEVENT contains VALARM")
 
@@ -513,7 +971,17 @@ def validate(cal: Calendar, data: dict, weeks: int = 2) -> int:
         window_start = series_start
     window_end = window_start + timedelta(days=weeks * 7 - 1)
 
-    got = expand_events(cal, window_start, window_end)
+    # Compare only the practice series. Meet events are validated separately
+    # so a meet falling in the 2-week window does not fail the weekly check.
+    practice_cal = Calendar()
+    for component in cal.walk("VEVENT"):
+        categories = component.get("categories")
+        cats = []
+        if categories is not None:
+            cats = [str(c).lower() for c in (categories.cats if hasattr(categories, "cats") else [categories])]
+        if any(cat == "practice" for cat in cats) or str(component.get("summary") or "").startswith("Swim practice"):
+            practice_cal.add_component(component)
+    got = expand_events(practice_cal, window_start, window_end)
     expected = expected_from_data(data, window_start, window_end)
     print(f"Expanded events {window_start.isoformat()} through {window_end.isoformat()}:")
     if not got:
@@ -547,9 +1015,40 @@ def validate(cal: Calendar, data: dict, weeks: int = 2) -> int:
     else:
         if has_nov13:
             problems.append("Nov 13 appeared even though it is outside the series start")
-        # And the generated ICS should not need that EXDATE.
-        if "20261113" in text:
+        # Practice EXDATE only — meet events from that weekend may still appear.
+        practice_ics = practice_cal.to_ical().decode("utf-8")
+        if "EXDATE" in practice_ics and "20261113" in practice_ics:
             problems.append("Nov 13 EXDATE was written even though it is before series start")
+
+    meet_events = [
+        component
+        for component in cal.walk("VEVENT")
+        if str(component.get("uid") or "").startswith("meet-")
+    ]
+    if not meet_events:
+        problems.append("no meet events were added to the calendar")
+    else:
+        print("Meet events:")
+        for component in meet_events:
+            start = component.decoded("dtstart")
+            end = component.decoded("dtend")
+            summary = component.get("summary")
+            if isinstance(start, datetime):
+                start_s = fmt_when(start if start.tzinfo else start.replace(tzinfo=ET))
+                end_local = end if isinstance(end, datetime) else end
+                if isinstance(end_local, datetime):
+                    if end_local.tzinfo is None:
+                        end_local = end_local.replace(tzinfo=ET)
+                    end_s = end_local.astimezone(ET).strftime("%-I:%M %p").lstrip()
+                else:
+                    end_s = str(end_local)
+                print(f"  {start_s}–{end_s}  {summary}")
+            else:
+                end_s = (end - timedelta(days=1)).isoformat() if isinstance(end, date) else str(end)
+                print(f"  {start.isoformat()}–{end_s} (all day)  {summary}")
+        uids = [str(c.get("uid")) for c in meet_events]
+        if len(uids) != len(set(uids)):
+            problems.append("duplicate meet UIDs")
 
     if problems:
         print("Validation failed:", file=sys.stderr)
@@ -568,7 +1067,7 @@ def main() -> int:
     args = parser.parse_args()
 
     data = load_data(args.data)
-    cal = build_calendar(data)
+    cal = build_calendar(data, prior_path=args.out)
     payload = ics_bytes(cal)
     # Round-trip through icalendar to confirm the bytes parse.
     parsed = Calendar.from_ical(payload)

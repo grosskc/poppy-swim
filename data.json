@@ -8,6 +8,7 @@
     "born": "2016-09-05",
     "profileUrl": "https://myswimapp.com/swimmer/140062",
     "ohioResultsUrl": "https://www.gomotionapp.com/team/czohlsc/page/meets/25-26-sc-scheduleresults",
+    "captynUrl": "https://daytonraiders.captyn.com",
     "lastChecked": "2026-12-01T08:05:00-05:00",
     "lastCheckedLabel": "Dec 1, 2026, 8:05 AM ET",
     "bestTimesAsOf": "2026-11-15",
@@ -1668,6 +1669,7 @@
           }
         ],
         "relaysChecked": false,
+        "relayNote": "200 IM relay C (101) and 200 Free relay C (123) still need coach approval.",
         "suggestedEvents": [
           "100 Back",
           "50 Breast",

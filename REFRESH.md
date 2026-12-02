@@ -207,7 +207,7 @@ Optional check after editing the script: `node scripts/check_widget.js`.
 
 ## Practice calendar
 
-`practices` in `data.json` is the source of truth for Poppy’s Blue Group schedule. `scripts/build_calendar.py` writes `practices.ics` at the repo root. Do not hand-edit the `.ics` file. The family subscribe page is `calendar/index.html` (https://grosskc.github.io/poppy-swim/calendar/).
+`practices` and `meets` in `data.json` are the source of truth for Poppy’s Blue Group schedule and meet events. `scripts/build_calendar.py` writes `practices.ics` at the repo root. Do not hand-edit the `.ics` file. The family subscribe page is `calendar/index.html` (https://grosskc.github.io/poppy-swim/calendar/).
 
 The meets-watch routine should also:
 
@@ -217,7 +217,7 @@ The meets-watch routine should also:
 - After any `practices` edit, keep `const DATA` in `index.html` in sync and run `python3 scripts/build_calendar.py` so `practices.ics` is regenerated. Include `practices.ics` in the commit.
 - Alert Kevin when a cancellation or schedule change is posted.
 
-The feed is practices only. Do not add meets to `practices.ics` unless a later decision says otherwise: most upcoming meets still lack session times or a firm entry.
+The same `practices.ics` feed also includes upcoming meets and meets from the last 60 days (skip info-only meets with no dates), plus a short entry-deadline event when entry is still open, Poppy is not entered yet, and the deadline is in the future. After any `meets` edit, run `python3 scripts/build_calendar.py` so those events stay current. Meet events use stable UIDs (`meet-<id>@poppy-swim`).
 
 `build_calendar.py` applies cancellations on or after `practices.seriesStart` as `EXDATE` values. Earlier cancellations stay in `changes` for history but are not written into the file. Subscribers set their own alerts; do not add a `VALARM`.
 
