@@ -33,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · DRAC
 DTSTART;TZID=America/New_York:20261116T172000
 DTEND;TZID=America/New_York:20261116T185000
-DTSTAMP:20261202T120501Z
+DTSTAMP:20261204T125603Z
 UID:practice-blue-monday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -51,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · DRAC
 DTSTART;TZID=America/New_York:20261117T165000
 DTEND;TZID=America/New_York:20261117T182000
-DTSTAMP:20261202T120501Z
+DTSTAMP:20261204T125603Z
 UID:practice-blue-tuesday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -69,7 +69,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Wright State
 DTSTART;TZID=America/New_York:20261118T180000
 DTEND;TZID=America/New_York:20261118T193000
-DTSTAMP:20261202T120501Z
+DTSTAMP:20261204T125603Z
 UID:practice-blue-wednesday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -88,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · DRAC
 DTSTART;TZID=America/New_York:20261119T173000
 DTEND;TZID=America/New_York:20261119T190000
-DTSTAMP:20261202T120501Z
+DTSTAMP:20261204T125603Z
 UID:practice-blue-thursday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -106,7 +106,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Wright State
 DTSTART;TZID=America/New_York:20261120T180000
 DTEND;TZID=America/New_York:20261120T193000
-DTSTAMP:20261202T120501Z
+DTSTAMP:20261204T125603Z
 UID:practice-blue-friday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -125,7 +125,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261125T101500
 DTEND;TZID=America/New_York:20261125T114500
-DTSTAMP:20261202T120501Z
+DTSTAMP:20261204T125603Z
 UID:practice-blue-wednesday-20261125@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -140,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261127T101500
 DTEND;TZID=America/New_York:20261127T114500
-DTSTAMP:20261202T120501Z
+DTSTAMP:20261204T125603Z
 UID:practice-blue-friday-20261127@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -155,7 +155,7 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: City of Mason November Invitational
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261116
-DTSTAMP:20261202T120501Z
+DTSTAMP:2026-12-02 12:05:01+00:00
 UID:meet-cmu9z1nch03wgt4n37fe1r57i@poppy-swim
 SEQUENCE:0
 CATEGORIES:Meet
@@ -198,24 +198,30 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: Little Elves
 DTSTART;TZID=America/New_York:20261206T081500
 DTEND;TZID=America/New_York:20261206T121500
-DTSTAMP:20261202T120501Z
+DTSTAMP:2026-12-04 12:56:03+00:00
 UID:meet-cmw57c22t01b015obb85d0rko@poppy-swim
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Meet
 CLASS:PUBLIC
 DESCRIPTION:Declared IN: 100 Breast\, 50 Back\, 50 Breast\n\nEvents:\nSess
  ion 1\, Sun Dec 6: 100 Breast (111)\, 50 Back (115)\, 50 Breast (117)\n200
   IM relay C (101) and 200 Free relay C (123) still need coach approval.\n
- \nSession times:\n9–10 session · 2026-12-06 · Deck opens 8:15 AM · Wa
- rm-up 8:30 AM · Poppy is a 9–10 swimmer. The 8 & Under session is in th
- e afternoon. Meet start time is not listed in the announcement.\n\nThe end
-  time is estimated.\n\nEntry deadline: Fri\, Nov 27\, 2026\, 11:59 PM ET\;
-  Mon\, Nov 30\, 2026 (host receipt deadline\; no time listed).\n\nFee: $7 
- per individual event\, $10 per relay\, plus $4 Ohio LSC and $12 facility s
- urcharge per swimmer.\n\nMaximum 4 individual events.\n\nMeet announcement
- : https://api.captyn.com/s3/878dfbb3-e492-429c-a86f-a99363eadef2\nCaptyn m
- eet page: https://daytonraiders.captyn.com/account/meets/cmw57c22t01b015ob
- b85d0rko\nFamily dashboard: https://grosskc.github.io/poppy-swim/
+ \nHeat / lane:\nSunday\, Dec 6 · Session 1\n100 Breast (111)\, Heat 3\, L
+ ane 6\n50 Back (115)\, Heat 10\, Lane 5\n50 Breast (117)\, Heat 8\, Lane 5
+ \n\nSession times:\n9–10 session · 2026-12-06 · Deck opens 8:15 AM · 
+ Warm-up 8:35–8:55 AM (Dayton Raiders assigned lane time\; deck opens 8:1
+ 5 AM) · Start 9:15 AM · Poppy is a 9–10 swimmer. The 8 & Under session
+  is in the afternoon.\n\nThe end time is estimated.\n\nEntry deadline: Fri
+ \, Nov 27\, 2026\, 11:59 PM ET\; Mon\, Nov 30\, 2026 (host receipt deadlin
+ e\; no time listed).\n\nFee: $7 per individual event\, $10 per relay\, plu
+ s $4 Ohio LSC and $12 facility surcharge per swimmer.\n\nMaximum 4 individ
+ ual events.\n\nMeet announcement: https://api.captyn.com/s3/878dfbb3-e492-
+ 429c-a86f-a99363eadef2\nHeat sheet (9–10): https://api.captyn.com/s3/667
+ 18019-0160-4c30-9f35-f508616656da\nTimeline: https://api.captyn.com/s3/e23
+ 63556-a05a-4420-8594-2bb769b7fc00\nWarm-ups: https://api.captyn.com/s3/7c7
+ 090fd-dba6-4c18-bc3d-23b9350bfa64\nCaptyn meet page: https://daytonraiders
+ .captyn.com/account/meets/cmw57c22t01b015obb85d0rko\nFamily dashboard: htt
+ ps://grosskc.github.io/poppy-swim/
 LOCATION:Corwin M. Nixon Aquatic Center\, Miami University\, 750 S. Oak St
  .\, Oxford\, OH 45056
 STATUS:CONFIRMED
@@ -227,7 +233,7 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: Bill Houk Holiday Classic
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261202T120501Z
+DTSTAMP:2026-12-02 12:05:01+00:00
 UID:meet-cmw56w7ib012a13mupz44lma8@poppy-swim
 SEQUENCE:0
 CATEGORIES:Meet
@@ -246,15 +252,16 @@ SUMMARY:Poppy meet: 2026 OH VDC SW Dayton WAVE (Virtual Distance Challenge
  )
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261202T120501Z
+DTSTAMP:2026-12-04 12:56:03+00:00
 UID:meet-cmuwxawbe0fas0yok1m1fqbu3@poppy-swim
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Meet
 CLASS:PUBLIC
 DESCRIPTION:Entries open — Poppy not declared yet (Kevin/Mandy decide wi
- th the coach)\n\nEntry deadline: Fri\, Dec 11\, 2026\, 11:59 PM.\n\nCaptyn
-  meet page: https://daytonraiders.captyn.com/account/meets/cmuwxawbe0fas0y
- ok1m1fqbu3\nFamily dashboard: https://grosskc.github.io/poppy-swim/
+ th the coach)\n\nEntry deadline: Fri\, Dec 11\, 2026\, 11:59 PM ET.\n\nMee
+ t info: https://api.captyn.com/s3/bbc98ca1-d896-4b0c-b624-1930c914bfba\nCa
+ ptyn meet page: https://daytonraiders.captyn.com/account/meets/cmuwxawbe0f
+ as0yok1m1fqbu3\nFamily dashboard: https://grosskc.github.io/poppy-swim/
 LOCATION:Kettering\, OH
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -266,15 +273,15 @@ SUMMARY:Poppy meet entry deadline: 2026 OH VDC SW Dayton WAVE (Virtual Dis
  tance Challenge)
 DTSTART;TZID=America/New_York:20261211T233000
 DTEND;TZID=America/New_York:20261212T000000
-DTSTAMP:20261202T120501Z
+DTSTAMP:2026-12-04 12:56:03+00:00
 UID:meet-cmuwxawbe0fas0yok1m1fqbu3-deadline@poppy-swim
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Meet deadline
 CLASS:PUBLIC
 DESCRIPTION:Entries open — Poppy not declared yet (Kevin/Mandy decide wi
- th the coach)\n\nFri\, Dec 11\, 2026\, 11:59 PM.\n\nCaptyn meet page: http
- s://daytonraiders.captyn.com/account/meets/cmuwxawbe0fas0yok1m1fqbu3\n\nFa
- mily dashboard: https://grosskc.github.io/poppy-swim/
+ th the coach)\n\nFri\, Dec 11\, 2026\, 11:59 PM ET.\n\nCaptyn meet page: h
+ ttps://daytonraiders.captyn.com/account/meets/cmuwxawbe0fas0yok1m1fqbu3\n
+ \nFamily dashboard: https://grosskc.github.io/poppy-swim/
 LOCATION:Kettering\, OH
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -285,7 +292,7 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: 2027 Mid-States
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261202T120501Z
+DTSTAMP:2026-12-02 12:05:01+00:00
 UID:meet-cmuww8j0j0j371ookqb5fn2vz@poppy-swim
 SEQUENCE:0
 CATEGORIES:Meet
@@ -305,7 +312,7 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: DR Winter Invite
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261202T120501Z
+DTSTAMP:2026-12-02 12:05:01+00:00
 UID:meet-cmuwwb6ft0fem15ok5tdb937t@poppy-swim
 SEQUENCE:0
 CATEGORIES:Meet
@@ -324,7 +331,7 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: WAVE Bischoff Medals Meet
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270125
-DTSTAMP:20261202T120501Z
+DTSTAMP:2026-12-02 12:05:01+00:00
 UID:meet-cmuwwgprh0oag1cnd8t4lm8a7@poppy-swim
 SEQUENCE:0
 CATEGORIES:Meet
@@ -342,7 +349,7 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: RAYS February Invite
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261202T120501Z
+DTSTAMP:2026-12-02 12:05:01+00:00
 UID:meet-cmuwwk3450n6w1ondx9itiquh@poppy-swim
 SEQUENCE:0
 CATEGORIES:Meet
@@ -360,7 +367,7 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: Regional Championships
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
-DTSTAMP:20261202T120501Z
+DTSTAMP:2026-12-02 12:05:01+00:00
 UID:meet-cmuwwqzlh0f8c0yokr46ycrq1@poppy-swim
 SEQUENCE:0
 CATEGORIES:Meet
@@ -378,7 +385,7 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: SC Junior Championships
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261202T120501Z
+DTSTAMP:2026-12-02 12:05:01+00:00
 UID:meet-cmuwwy7m30n8j1ondybdtq81g@poppy-swim
 SEQUENCE:0
 CATEGORIES:Meet
@@ -396,7 +403,7 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: CSC Fall Frenzy
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261109
-DTSTAMP:20261202T120501Z
+DTSTAMP:2026-12-02 12:05:01+00:00
 UID:meet-cmu4ijvnj0scv1cn1xyugk956@poppy-swim
 SEQUENCE:0
 CATEGORIES:Meet
@@ -416,7 +423,7 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: Payson's Journey Memorial
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261019
-DTSTAMP:20261202T120501Z
+DTSTAMP:2026-12-02 12:05:01+00:00
 UID:meet-cmu9y616c035n0xmvugltb04k@poppy-swim
 SEQUENCE:0
 CATEGORIES:Meet

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T10:03:08-05:00",
-  "asOfDate": "2026-12-02",
+  "generatedAt": "2026-12-04T07:56:02-05:00",
+  "asOfDate": "2026-12-04",
   "dashboardUrl": "https://grosskc.github.io/poppy-swim/#meets",
   "swimmer": "Poppy",
   "swimmerFull": "Poppy Gawelek-Gross",
   "club": "Dayton Raiders",
-  "mode": "deadline",
+  "mode": "entries",
   "meet": {
     "id": "cmw57c22t01b015obb85d0rko",
     "name": "Little Elves",
@@ -25,8 +25,8 @@
         "dayLabel": "Sunday, Dec 6",
         "dayShort": "Sun",
         "label": "9–10 session",
-        "warmup": "8:30 AM",
-        "start": null,
+        "warmup": "8:35–8:55 AM (Dayton Raiders assigned lane time; deck opens 8:15 AM)",
+        "start": "9:15 AM",
         "deckOpens": "8:15 AM"
       }
     ],
@@ -37,13 +37,79 @@
       "open": true,
       "hostDeadlineLabel": "Mon, Nov 30, 2026 (host receipt deadline; no time listed)"
     },
-    "days": [],
-    "events": [],
-    "suggestedEvents": [
-      "100 Back",
-      "50 Breast",
-      "50 Back",
-      "100 IM"
+    "days": [
+      {
+        "date": "2026-12-06",
+        "dayLabel": "Sunday, Dec 6",
+        "dayShort": "Sun",
+        "dayCompact": "Sun Dec 6",
+        "weekday": "sun"
+      }
+    ],
+    "events": [
+      {
+        "date": "2026-12-06",
+        "dayLabel": "Sunday, Dec 6",
+        "dayShort": "Sun",
+        "session": "Session 1",
+        "eventNumber": "111",
+        "heat": 3,
+        "lane": 6,
+        "stroke": "BR",
+        "name": "100 Breast",
+        "relay": false,
+        "seed": "1:25.59",
+        "best": "1:25.59",
+        "goal": {
+          "label": "AAA",
+          "time": "1:24.69"
+        },
+        "start": "11:03 AM",
+        "startAt": "2026-12-06T11:03:00-05:00",
+        "status": null
+      },
+      {
+        "date": "2026-12-06",
+        "dayLabel": "Sunday, Dec 6",
+        "dayShort": "Sun",
+        "session": "Session 1",
+        "eventNumber": "115",
+        "heat": 10,
+        "lane": 5,
+        "stroke": "BK",
+        "name": "50 Back",
+        "relay": false,
+        "seed": "35.34",
+        "best": "35.34",
+        "goal": {
+          "label": "AAA",
+          "time": "34.39"
+        },
+        "start": "11:29 AM",
+        "startAt": "2026-12-06T11:29:00-05:00",
+        "status": null
+      },
+      {
+        "date": "2026-12-06",
+        "dayLabel": "Sunday, Dec 6",
+        "dayShort": "Sun",
+        "session": "Session 1",
+        "eventNumber": "117",
+        "heat": 8,
+        "lane": 5,
+        "stroke": "BR",
+        "name": "50 Breast",
+        "relay": false,
+        "seed": "39.27",
+        "best": "39.27",
+        "goal": {
+          "label": "AAA",
+          "time": "38.89"
+        },
+        "start": "11:57 AM",
+        "startAt": "2026-12-06T11:57:00-05:00",
+        "status": null
+      }
     ]
   }
 }

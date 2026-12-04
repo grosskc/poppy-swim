@@ -28,8 +28,8 @@
       "metric": "MySwimApp Power Score",
       "source": "MySwimApp"
     },
-    "meetsAsOf": "2026-12-01T08:05:00-05:00",
-    "meetsAsOfLabel": "Dec 1, 2026, 8:05 AM ET"
+    "meetsAsOf": "2026-12-04T07:56:02-05:00",
+    "meetsAsOfLabel": "Dec 4, 2026, 7:56 AM ET"
   },
   "eventCatalog": {
     "scy": [
@@ -1585,9 +1585,9 @@
           "label": "9–10 session",
           "date": "2026-12-06",
           "deckOpens": "8:15 AM",
-          "warmup": "8:30 AM",
-          "start": null,
-          "notes": "Poppy is a 9–10 swimmer. The 8 & Under session is in the afternoon. Meet start time is not listed in the announcement."
+          "warmup": "8:35–8:55 AM (Dayton Raiders assigned lane time; deck opens 8:15 AM)",
+          "start": "9:15 AM",
+          "notes": "Poppy is a 9–10 swimmer. The 8 & Under session is in the afternoon."
         }
       ],
       "eligibility": {
@@ -1684,10 +1684,81 @@
           "url": "https://api.captyn.com/s3/878dfbb3-e492-429c-a86f-a99363eadef2"
         },
         {
+          "label": "Heat sheet (9–10)",
+          "url": "https://api.captyn.com/s3/66718019-0160-4c30-9f35-f508616656da"
+        },
+        {
+          "label": "Timeline",
+          "url": "https://api.captyn.com/s3/e2363556-a05a-4420-8594-2bb769b7fc00"
+        },
+        {
+          "label": "Warm-ups",
+          "url": "https://api.captyn.com/s3/7c7090fd-dba6-4c18-bc3d-23b9350bfa64"
+        },
+        {
           "label": "Captyn meet page",
           "url": "https://daytonraiders.captyn.com/account/meets/cmw57c22t01b015obb85d0rko"
         }
-      ]
+      ],
+      "entries": [
+        {
+          "date": "2026-12-06",
+          "dayLabel": "Sunday, Dec 6",
+          "session": "Session 1",
+          "sessionDetail": "9–10 · Miami University Aquatic Center",
+          "warmup": "8:35–8:55 AM",
+          "start": "9:15 AM",
+          "heatLaneSource": "posted heat sheet PDF",
+          "eventNumber": "111",
+          "name": "100 Breast",
+          "stroke": "Breast",
+          "heat": 3,
+          "lane": 6,
+          "seed": "1:25.59",
+          "estStart": "11:03 AM",
+          "time": null,
+          "status": null
+        },
+        {
+          "date": "2026-12-06",
+          "dayLabel": "Sunday, Dec 6",
+          "session": "Session 1",
+          "sessionDetail": "9–10 · Miami University Aquatic Center",
+          "warmup": "8:35–8:55 AM",
+          "start": "9:15 AM",
+          "heatLaneSource": "posted heat sheet PDF",
+          "eventNumber": "115",
+          "name": "50 Back",
+          "stroke": "Back",
+          "heat": 10,
+          "lane": 5,
+          "seed": "35.34",
+          "estStart": "11:29 AM",
+          "time": null,
+          "status": null
+        },
+        {
+          "date": "2026-12-06",
+          "dayLabel": "Sunday, Dec 6",
+          "session": "Session 1",
+          "sessionDetail": "9–10 · Miami University Aquatic Center",
+          "warmup": "8:35–8:55 AM",
+          "start": "9:15 AM",
+          "heatLaneSource": "posted heat sheet PDF",
+          "eventNumber": "117",
+          "name": "50 Breast",
+          "stroke": "Breast",
+          "heat": 8,
+          "lane": 5,
+          "seed": "39.27",
+          "estStart": "11:57 AM",
+          "time": null,
+          "status": null
+        }
+      ],
+      "entriesSource": "posted heat sheet PDF",
+      "entriesSourceNote": "Heats and lanes are from the heat sheet posted Dec 3 (9–10 session). Est. start is the event start time on the published session timeline, not her heat time. Heat order can change on deck.",
+      "entriesRelaysNote": "Relays 101 (200 IM relay C) and 123 (200 Free relay C) are not on the heat sheet with her name; they are omitted until the coach confirms."
     },
     {
       "id": "cmw56w7ib012a13mupz44lma8",
@@ -1742,13 +1813,17 @@
       "entry": {
         "open": true,
         "deadline": "2026-12-11T23:59:00-05:00",
-        "deadlineLabel": "Fri, Dec 11, 2026, 11:59 PM"
+        "deadlineLabel": "Fri, Dec 11, 2026, 11:59 PM ET"
       },
       "poppy": {
         "status": "not_declared",
         "statusLabel": "Entries open — Poppy not declared yet (Kevin/Mandy decide with the coach)"
       },
       "links": [
+        {
+          "label": "Meet info",
+          "url": "https://api.captyn.com/s3/bbc98ca1-d896-4b0c-b624-1930c914bfba"
+        },
         {
           "label": "Captyn meet page",
           "url": "https://daytonraiders.captyn.com/account/meets/cmuwxawbe0fas0yok1m1fqbu3"
@@ -2061,7 +2136,7 @@
     "enrolledSince": "2026-08-19",
     "timezone": "America/New_York",
     "seriesStart": "2026-11-16",
-    "asOf": "2026-11-19",
+    "asOf": "2026-12-04",
     "calendarName": "Poppy Swim Practice",
     "locations": {
       "DRAC": {
