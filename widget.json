@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T07:56:02-05:00",
-  "asOfDate": "2026-12-04",
+  "generatedAt": "2026-12-06T12:28:05-05:00",
+  "asOfDate": "2026-12-06",
   "dashboardUrl": "https://grosskc.github.io/poppy-swim/#meets",
   "swimmer": "Poppy",
   "swimmerFull": "Poppy Gawelek-Gross",
@@ -14,7 +14,7 @@
     "datesLabel": "Sun, Dec 6, 2026",
     "startDate": "2026-12-06",
     "endDate": "2026-12-06",
-    "status": "upcoming",
+    "status": "in_progress",
     "venue": "Corwin M. Nixon Aquatic Center, Miami University",
     "venueShort": "Corwin M. Nixon Aquatic Center",
     "address": "750 S. Oak St., Oxford, OH 45056",

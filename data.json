@@ -28,8 +28,8 @@
       "metric": "MySwimApp Power Score",
       "source": "MySwimApp"
     },
-    "meetsAsOf": "2026-12-04T07:56:02-05:00",
-    "meetsAsOfLabel": "Dec 4, 2026, 7:56 AM ET"
+    "meetsAsOf": "2026-12-06T12:28:05-05:00",
+    "meetsAsOfLabel": "Dec 6, 2026, 12:28 PM ET"
   },
   "eventCatalog": {
     "scy": [
@@ -1266,7 +1266,7 @@
     "ohioJcs": {
       "name": "Ohio JCs",
       "date": "Mar 10–15, 2027",
-      "place": "Spire"
+      "place": "SPIRE, Geneva OH"
     },
     "zones": {
       "name": "Zones (LCM)",
@@ -1996,15 +1996,15 @@
     },
     {
       "id": "cmuwwy7m30n8j1ondybdtq81g",
-      "name": "SC Junior Championships",
+      "name": "2027 Ohio SC State Junior Championships",
       "datesLabel": "Thu–Sun, Mar 11–14, 2027",
       "startDate": "2027-03-11",
       "endDate": "2027-03-14",
-      "host": null,
+      "host": "Ohio Swimming",
       "venue": {
-        "name": null,
-        "address": null,
-        "mapsUrl": null
+        "name": "SPIRE Academy Aquatics Center",
+        "address": "5201 Spire Cir, Geneva, OH 44041",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=5201%20Spire%20Cir%2C%20Geneva%2C%20OH%2044041"
       },
       "sessions": [],
       "eligibility": {
@@ -2020,11 +2020,19 @@
         "status": "info_only",
         "statusLabel": "Info only — signup not open yet"
       },
-      "notes": "Venue is listed as TBD on Captyn.",
+      "notes": "10 & under swims timed finals. The 2027 meet book with session times and the entry deadline isn't posted yet. In 2026, 10 & under swam Thu, Fri afternoon and Sat afternoon. Book lodging early.",
       "links": [
         {
           "label": "Captyn meet page",
           "url": "https://daytonraiders.captyn.com/account/meets/cmuwwy7m30n8j1ondybdtq81g"
+        },
+        {
+          "label": "Official meet page",
+          "url": "https://www.gomotionapp.com/EventShow.jsp?id=1797850&team=czohlsc"
+        },
+        {
+          "label": "2026 meet book (guide)",
+          "url": "https://www.gomotionapp.com/ohuac/__eventform__/1526715_bb70863d-b94d-479b-8a00-bb082e1dad93.pdf"
         }
       ]
     },
