@@ -9,13 +9,13 @@
     "profileUrl": "https://myswimapp.com/swimmer/140062",
     "ohioResultsUrl": "https://www.gomotionapp.com/team/czohlsc/page/meets/25-26-sc-scheduleresults",
     "captynUrl": "https://daytonraiders.captyn.com",
-    "lastChecked": "2026-12-02T10:10:00-05:00",
-    "lastCheckedLabel": "Dec 2, 2026, 10:10 AM ET",
+    "lastChecked": "2026-12-07T10:08:00-05:00",
+    "lastCheckedLabel": "Dec 7, 2026, 10:08 AM ET",
     "bestTimesAsOf": "2026-11-15",
     "bestTimesAsOfLabel": "Nov 15, 2026",
     "midStatesWindowStart": "2026-09-01",
-    "snapshotUpdated": "2026-11-22T08:05:36-05:00",
-    "snapshotUpdatedLabel": "Nov 22, 2026, 8:05 AM ET",
+    "snapshotUpdated": "2026-12-07T10:08:00-05:00",
+    "snapshotUpdatedLabel": "Dec 7, 2026, 10:08 AM ET",
     "masonMeet": {
       "name": "City of Mason November Invitational",
       "dates": "Nov 13–15, 2026",
@@ -29,7 +29,38 @@
       "source": "MySwimApp"
     },
     "meetsAsOf": "2026-12-06T12:28:05-05:00",
-    "meetsAsOfLabel": "Dec 6, 2026, 12:28 PM ET"
+    "meetsAsOfLabel": "Dec 6, 2026, 12:28 PM ET",
+    "swimsCheckedAt": "2026-12-07T05:53:00-05:00",
+    "swims": {
+      "checkedAtLabel": "Dec 7, 2026, 5:53 AM ET",
+      "meets": [
+        {
+          "meet": "DR Intrasquad",
+          "date": "2026-09-26",
+          "loaded": true
+        },
+        {
+          "meet": "Payson's Journey Memorial",
+          "date": "2026-10-17",
+          "loaded": true
+        },
+        {
+          "meet": "CSC Fall Frenzy",
+          "date": "2026-11-08",
+          "loaded": true
+        },
+        {
+          "meet": "City of Mason November Invitational",
+          "date": "2026-11-13",
+          "loaded": true
+        },
+        {
+          "meet": "Little Elves",
+          "date": "2026-12-06",
+          "loaded": false
+        }
+      ]
+    }
   },
   "eventCatalog": {
     "scy": [
@@ -337,8 +368,7 @@
           "of": 10471
         },
         "usa": {
-          "rank": 737,
-          "of": 42072
+          "rank": 764
         }
       }
     },
@@ -359,8 +389,7 @@
           "of": 6409
         },
         "usa": {
-          "rank": 1090,
-          "of": 26862
+          "rank": 1116
         }
       }
     },
@@ -381,8 +410,7 @@
           "of": 2207
         },
         "usa": {
-          "rank": 884,
-          "of": 9169
+          "rank": 902
         }
       }
     },
@@ -403,8 +431,7 @@
           "of": 601
         },
         "usa": {
-          "rank": 589,
-          "of": 2613
+          "rank": 612
         }
       }
     },
@@ -425,8 +452,7 @@
           "of": 8990
         },
         "usa": {
-          "rank": 311,
-          "of": 35591
+          "rank": 333
         }
       }
     },
@@ -447,8 +473,7 @@
           "of": 4046
         },
         "usa": {
-          "rank": 184,
-          "of": 16369
+          "rank": 213
         }
       }
     },
@@ -469,8 +494,7 @@
           "of": 6004
         },
         "usa": {
-          "rank": 205,
-          "of": 26501
+          "rank": 203
         }
       }
     },
@@ -491,8 +515,7 @@
           "of": 2921
         },
         "usa": {
-          "rank": 217,
-          "of": 13340
+          "rank": 240
         }
       }
     },
@@ -513,8 +536,7 @@
           "of": 4477
         },
         "usa": {
-          "rank": 359,
-          "of": 19659
+          "rank": 365
         }
       }
     },
@@ -535,8 +557,7 @@
           "of": 1023
         },
         "usa": {
-          "rank": 632,
-          "of": 4677
+          "rank": 643
         }
       }
     },
@@ -557,8 +578,7 @@
           "of": 4232
         },
         "usa": {
-          "rank": 358,
-          "of": 19998
+          "rank": 361
         }
       }
     },
@@ -579,8 +599,7 @@
           "of": 1300
         },
         "usa": {
-          "rank": 197,
-          "of": 5625
+          "rank": 192
         }
       }
     },
@@ -601,8 +620,7 @@
           "of": 4310
         },
         "usa": {
-          "rank": 575,
-          "of": 16702
+          "rank": 526
         }
       }
     },
@@ -623,8 +641,7 @@
           "of": 3439
         },
         "usa": {
-          "rank": 699,
-          "of": 13061
+          "rank": 635
         }
       }
     },
@@ -645,8 +662,7 @@
           "of": 4169
         },
         "usa": {
-          "rank": 280,
-          "of": 15690
+          "rank": 254
         }
       }
     },
@@ -667,8 +683,7 @@
           "of": 2650
         },
         "usa": {
-          "rank": 114,
-          "of": 9982
+          "rank": 97
         }
       }
     },
@@ -689,8 +704,7 @@
           "of": 3159
         },
         "usa": {
-          "rank": 141,
-          "of": 12989
+          "rank": 121
         }
       }
     },
@@ -711,8 +725,7 @@
           "of": 2371
         },
         "usa": {
-          "rank": 342,
-          "of": 9862
+          "rank": 313
         }
       }
     },
@@ -733,8 +746,7 @@
           "of": 943
         },
         "usa": {
-          "rank": 507,
-          "of": 3791
+          "rank": 460
         }
       }
     }

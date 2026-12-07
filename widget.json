@@ -1,115 +1,33 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T12:28:05-05:00",
-  "asOfDate": "2026-12-06",
+  "generatedAt": "2026-12-07T10:07:48-05:00",
+  "asOfDate": "2026-12-07",
   "dashboardUrl": "https://grosskc.github.io/poppy-swim/#meets",
   "swimmer": "Poppy",
   "swimmerFull": "Poppy Gawelek-Gross",
   "club": "Dayton Raiders",
-  "mode": "entries",
+  "mode": "deadline",
   "meet": {
-    "id": "cmw57c22t01b015obb85d0rko",
-    "name": "Little Elves",
-    "shortName": "Little Elves",
-    "datesLabel": "Sun, Dec 6, 2026",
-    "startDate": "2026-12-06",
-    "endDate": "2026-12-06",
-    "status": "in_progress",
-    "venue": "Corwin M. Nixon Aquatic Center, Miami University",
-    "venueShort": "Corwin M. Nixon Aquatic Center",
-    "address": "750 S. Oak St., Oxford, OH 45056",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=750%20S.%20Oak%20St.%2C%20Oxford%2C%20OH%2045056",
-    "sessions": [
-      {
-        "date": "2026-12-06",
-        "dayLabel": "Sunday, Dec 6",
-        "dayShort": "Sun",
-        "label": "9–10 session",
-        "warmup": "8:35–8:55 AM (Dayton Raiders assigned lane time; deck opens 8:15 AM)",
-        "start": "9:15 AM",
-        "deckOpens": "8:15 AM"
-      }
-    ],
+    "id": "cmuwxawbe0fas0yok1m1fqbu3",
+    "name": "2026 OH VDC SW Dayton WAVE (Virtual Distance Challenge)",
+    "shortName": "2026 OH VDC SW Dayton WAVE (Virtual Distance Challenge)",
+    "datesLabel": "Sun, Dec 20, 2026",
+    "startDate": "2026-12-20",
+    "endDate": "2026-12-20",
+    "status": "upcoming",
+    "venue": "Kettering, OH",
+    "venueShort": "Kettering",
+    "address": null,
+    "mapsUrl": null,
+    "sessions": [],
     "deadline": {
-      "date": "2026-11-27",
-      "label": "Fri, Nov 27, 2026, 11:59 PM ET",
-      "kind": "team",
+      "date": "2026-12-11",
+      "label": "Fri, Dec 11, 2026, 11:59 PM ET",
+      "kind": null,
       "open": true,
-      "hostDeadlineLabel": "Mon, Nov 30, 2026 (host receipt deadline; no time listed)"
+      "hostDeadlineLabel": null
     },
-    "days": [
-      {
-        "date": "2026-12-06",
-        "dayLabel": "Sunday, Dec 6",
-        "dayShort": "Sun",
-        "dayCompact": "Sun Dec 6",
-        "weekday": "sun"
-      }
-    ],
-    "events": [
-      {
-        "date": "2026-12-06",
-        "dayLabel": "Sunday, Dec 6",
-        "dayShort": "Sun",
-        "session": "Session 1",
-        "eventNumber": "111",
-        "heat": 3,
-        "lane": 6,
-        "stroke": "BR",
-        "name": "100 Breast",
-        "relay": false,
-        "seed": "1:25.59",
-        "best": "1:25.59",
-        "goal": {
-          "label": "AAA",
-          "time": "1:24.69"
-        },
-        "start": "11:03 AM",
-        "startAt": "2026-12-06T11:03:00-05:00",
-        "status": null
-      },
-      {
-        "date": "2026-12-06",
-        "dayLabel": "Sunday, Dec 6",
-        "dayShort": "Sun",
-        "session": "Session 1",
-        "eventNumber": "115",
-        "heat": 10,
-        "lane": 5,
-        "stroke": "BK",
-        "name": "50 Back",
-        "relay": false,
-        "seed": "35.34",
-        "best": "35.34",
-        "goal": {
-          "label": "AAA",
-          "time": "34.39"
-        },
-        "start": "11:29 AM",
-        "startAt": "2026-12-06T11:29:00-05:00",
-        "status": null
-      },
-      {
-        "date": "2026-12-06",
-        "dayLabel": "Sunday, Dec 6",
-        "dayShort": "Sun",
-        "session": "Session 1",
-        "eventNumber": "117",
-        "heat": 8,
-        "lane": 5,
-        "stroke": "BR",
-        "name": "50 Breast",
-        "relay": false,
-        "seed": "39.27",
-        "best": "39.27",
-        "goal": {
-          "label": "AAA",
-          "time": "38.89"
-        },
-        "start": "11:57 AM",
-        "startAt": "2026-12-06T11:57:00-05:00",
-        "status": null
-      }
-    ]
+    "days": [],
+    "events": []
   }
 }
