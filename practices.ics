@@ -252,41 +252,27 @@ SUMMARY:Poppy meet: 2026 OH VDC SW Dayton WAVE (Virtual Distance Challenge
  )
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:2026-12-04 12:56:03+00:00
+DTSTAMP:2026-12-08 13:08:14+00:00
 UID:meet-cmuwxawbe0fas0yok1m1fqbu3@poppy-swim
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Meet
 CLASS:PUBLIC
-DESCRIPTION:Entries open — Poppy not declared yet (Kevin/Mandy decide wi
- th the coach)\n\nEntry deadline: Fri\, Dec 11\, 2026\, 11:59 PM ET.\n\nMee
- t info: https://api.captyn.com/s3/bbc98ca1-d896-4b0c-b624-1930c914bfba\nCa
- ptyn meet page: https://daytonraiders.captyn.com/account/meets/cmuwxawbe0f
- as0yok1m1fqbu3\nFamily dashboard: https://grosskc.github.io/poppy-swim/
-LOCATION:Kettering\, OH
+DESCRIPTION:Declared IN: 500 Free\n\nEvents:\nSession 1\, Sun Dec 20: 500 
+ Free (102C)\n\nSession times:\nSession 1 · 2026-12-20 · Warm-ups TBA\, i
+ n the morning.\n\nEntry deadline: Fri\, Dec 11\, 2026\, 11:59 PM ET\; Mon
+ \, Dec 14\, 2026\, 4:00 PM ET (host receipt deadline).\n\nFee: $10 per ind
+ ividual event\, plus $4 Ohio LSC surcharge and $5 facility fee per swimmer
+ .\n\nMeet info: https://api.captyn.com/s3/bbc98ca1-d896-4b0c-b624-1930c914
+ bfba\nOfficial meet homepage: https://www.gomotionapp.com/team/ohkcst/page
+ /calendar#/team-events/upcoming/1768606\nCaptyn meet page: https://daytonr
+ aiders.captyn.com/account/meets/cmx2awwqq089d1cogr3qulesk\nFamily dashboar
+ d: https://grosskc.github.io/poppy-swim/
+LOCATION:Kettering Recreation Complex\, 2900 Glengarry Rd.\, Kettering\, O
+ H 45420
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-URL:https://daytonraiders.captyn.com/account/meets/cmuwxawbe0fas0yok1m1fqb
- u3
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Poppy meet entry deadline: 2026 OH VDC SW Dayton WAVE (Virtual Dis
- tance Challenge)
-DTSTART;TZID=America/New_York:20261211T233000
-DTEND;TZID=America/New_York:20261212T000000
-DTSTAMP:2026-12-07 15:07:48+00:00
-UID:meet-cmuwxawbe0fas0yok1m1fqbu3-deadline@poppy-swim
-SEQUENCE:3
-CATEGORIES:Meet deadline
-CLASS:PUBLIC
-DESCRIPTION:Entries open — Poppy not declared yet (Kevin/Mandy decide wi
- th the coach)\n\nFri\, Dec 11\, 2026\, 11:59 PM ET.\n\nCaptyn meet page: h
- ttps://daytonraiders.captyn.com/account/meets/cmuwxawbe0fas0yok1m1fqbu3\n
- \nFamily dashboard: https://grosskc.github.io/poppy-swim/
-LOCATION:Kettering\, OH
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://daytonraiders.captyn.com/account/meets/cmuwxawbe0fas0yok1m1fqb
- u3
+URL:https://daytonraiders.captyn.com/account/meets/cmx2awwqq089d1cogr3qule
+ sk
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Poppy meet: 2027 Mid-States

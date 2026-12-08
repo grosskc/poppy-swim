@@ -28,8 +28,8 @@
       "metric": "MySwimApp Power Score",
       "source": "MySwimApp"
     },
-    "meetsAsOf": "2026-12-06T12:28:05-05:00",
-    "meetsAsOfLabel": "Dec 6, 2026, 12:28 PM ET",
+    "meetsAsOf": "2026-12-08T08:06:00-05:00",
+    "meetsAsOfLabel": "Dec 8, 2026, 8:06 AM ET",
     "swimsCheckedAt": "2026-12-07T05:53:00-05:00",
     "swims": {
       "checkedAtLabel": "Dec 7, 2026, 5:53 AM ET",
@@ -1814,22 +1814,44 @@
       "datesLabel": "Sun, Dec 20, 2026",
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
-      "host": null,
+      "host": "Tidal Wave Aquatics",
       "venue": {
-        "name": "Kettering, OH",
-        "address": null,
-        "mapsUrl": null
+        "name": "Kettering Recreation Complex",
+        "address": "2900 Glengarry Rd., Kettering, OH 45420",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2900+Glengarry+Rd.%2C+Kettering%2C+OH+45420"
       },
-      "sessions": [],
-      "eligibility": null,
+      "sessions": [
+        {
+          "label": "Session 1",
+          "date": "2026-12-20",
+          "warmup": null,
+          "start": null,
+          "notes": "Warm-ups TBA, in the morning."
+        }
+      ],
+      "eligibility": {
+        "eligible": true,
+        "label": "Eligible — declared IN"
+      },
       "entry": {
         "open": true,
         "deadline": "2026-12-11T23:59:00-05:00",
-        "deadlineLabel": "Fri, Dec 11, 2026, 11:59 PM ET"
+        "deadlineLabel": "Fri, Dec 11, 2026, 11:59 PM ET",
+        "deadlineKind": "team",
+        "fee": "$10 per individual event, plus $4 Ohio LSC surcharge and $5 facility fee per swimmer",
+        "hostDeadlineLabel": "Mon, Dec 14, 2026, 4:00 PM ET (host receipt deadline)"
       },
       "poppy": {
-        "status": "not_declared",
-        "statusLabel": "Entries open — Poppy not declared yet (Kevin/Mandy decide with the coach)"
+        "status": "entered",
+        "statusLabel": "Declared IN: 500 Free",
+        "events": [
+          {
+            "session": "Session 1, Sun Dec 20",
+            "items": [
+              "500 Free"
+            ]
+          }
+        ]
       },
       "links": [
         {
@@ -1837,8 +1859,25 @@
           "url": "https://api.captyn.com/s3/bbc98ca1-d896-4b0c-b624-1930c914bfba"
         },
         {
+          "label": "Official meet homepage",
+          "url": "https://www.gomotionapp.com/team/ohkcst/page/calendar#/team-events/upcoming/1768606"
+        },
+        {
           "label": "Captyn meet page",
-          "url": "https://daytonraiders.captyn.com/account/meets/cmuwxawbe0fas0yok1m1fqbu3"
+          "url": "https://daytonraiders.captyn.com/account/meets/cmx2awwqq089d1cogr3qulesk"
+        }
+      ],
+      "sanction": "OH-27SC-74",
+      "offeredEvents": [
+        {
+          "number": "101C",
+          "name": "1650 Free",
+          "seed": null
+        },
+        {
+          "number": "102C",
+          "name": "500 Free",
+          "seed": "6:59.46"
         }
       ]
     },

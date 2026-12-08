@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T10:07:48-05:00",
-  "asOfDate": "2026-12-07",
+  "generatedAt": "2026-12-08T08:06:23-05:00",
+  "asOfDate": "2026-12-08",
   "dashboardUrl": "https://grosskc.github.io/poppy-swim/#meets",
   "swimmer": "Poppy",
   "swimmerFull": "Poppy Gawelek-Gross",
@@ -15,17 +15,27 @@
     "startDate": "2026-12-20",
     "endDate": "2026-12-20",
     "status": "upcoming",
-    "venue": "Kettering, OH",
-    "venueShort": "Kettering",
-    "address": null,
-    "mapsUrl": null,
-    "sessions": [],
+    "venue": "Kettering Recreation Complex",
+    "venueShort": "Kettering Recreation Complex",
+    "address": "2900 Glengarry Rd., Kettering, OH 45420",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2900+Glengarry+Rd.%2C+Kettering%2C+OH+45420",
+    "sessions": [
+      {
+        "date": "2026-12-20",
+        "dayLabel": "Sunday, Dec 20",
+        "dayShort": "Sun",
+        "label": "Session 1",
+        "warmup": null,
+        "start": null,
+        "deckOpens": null
+      }
+    ],
     "deadline": {
       "date": "2026-12-11",
       "label": "Fri, Dec 11, 2026, 11:59 PM ET",
-      "kind": null,
+      "kind": "team",
       "open": true,
-      "hostDeadlineLabel": null
+      "hostDeadlineLabel": "Mon, Dec 14, 2026, 4:00 PM ET (host receipt deadline)"
     },
     "days": [],
     "events": []
