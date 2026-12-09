@@ -33,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · DRAC
 DTSTART;TZID=America/New_York:20261116T172000
 DTEND;TZID=America/New_York:20261116T185000
-DTSTAMP:20261207T150748Z
+DTSTAMP:20261209T151147Z
 UID:practice-blue-monday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -51,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · DRAC
 DTSTART;TZID=America/New_York:20261117T165000
 DTEND;TZID=America/New_York:20261117T182000
-DTSTAMP:20261207T150748Z
+DTSTAMP:20261209T151147Z
 UID:practice-blue-tuesday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -69,7 +69,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Wright State
 DTSTART;TZID=America/New_York:20261118T180000
 DTEND;TZID=America/New_York:20261118T193000
-DTSTAMP:20261207T150748Z
+DTSTAMP:20261209T151147Z
 UID:practice-blue-wednesday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -88,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · DRAC
 DTSTART;TZID=America/New_York:20261119T173000
 DTEND;TZID=America/New_York:20261119T190000
-DTSTAMP:20261207T150748Z
+DTSTAMP:20261209T151147Z
 UID:practice-blue-thursday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -106,7 +106,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Wright State
 DTSTART;TZID=America/New_York:20261120T180000
 DTEND;TZID=America/New_York:20261120T193000
-DTSTAMP:20261207T150748Z
+DTSTAMP:20261209T151147Z
 UID:practice-blue-friday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -125,7 +125,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261125T101500
 DTEND;TZID=America/New_York:20261125T114500
-DTSTAMP:20261207T150748Z
+DTSTAMP:20261209T151147Z
 UID:practice-blue-wednesday-20261125@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -140,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261127T101500
 DTEND;TZID=America/New_York:20261127T114500
-DTSTAMP:20261207T150748Z
+DTSTAMP:20261209T151147Z
 UID:practice-blue-friday-20261127@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -198,30 +198,29 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: Little Elves
 DTSTART;TZID=America/New_York:20261206T081500
 DTEND;TZID=America/New_York:20261206T121500
-DTSTAMP:2026-12-07 15:07:48+00:00
+DTSTAMP:2026-12-09 15:11:47+00:00
 UID:meet-cmw57c22t01b015obb85d0rko@poppy-swim
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Meet
 CLASS:PUBLIC
-DESCRIPTION:Declared IN: 100 Breast\, 50 Back\, 50 Breast\n\nEvents:\nSess
- ion 1\, Sun Dec 6: 100 Breast (111)\, 50 Back (115)\, 50 Breast (117)\n200
-  IM relay C (101) and 200 Free relay C (123) still need coach approval.\n
- \nHeat / lane:\nSunday\, Dec 6 · Session 1\n100 Breast (111)\, Heat 3\, L
- ane 6\n50 Back (115)\, Heat 10\, Lane 5\n50 Breast (117)\, Heat 8\, Lane 5
- \n\nSession times:\n9–10 session · 2026-12-06 · Deck opens 8:15 AM · 
- Warm-up 8:35–8:55 AM (Dayton Raiders assigned lane time\; deck opens 8:1
- 5 AM) · Start 9:15 AM · Poppy is a 9–10 swimmer. The 8 & Under session
-  is in the afternoon.\n\nThe end time is estimated.\n\nEntry deadline: Fri
- \, Nov 27\, 2026\, 11:59 PM ET\; Mon\, Nov 30\, 2026 (host receipt deadlin
- e\; no time listed).\n\nFee: $7 per individual event\, $10 per relay\, plu
- s $4 Ohio LSC and $12 facility surcharge per swimmer.\n\nMaximum 4 individ
- ual events.\n\nMeet announcement: https://api.captyn.com/s3/878dfbb3-e492-
- 429c-a86f-a99363eadef2\nHeat sheet (9–10): https://api.captyn.com/s3/667
- 18019-0160-4c30-9f35-f508616656da\nTimeline: https://api.captyn.com/s3/e23
- 63556-a05a-4420-8594-2bb769b7fc00\nWarm-ups: https://api.captyn.com/s3/7c7
- 090fd-dba6-4c18-bc3d-23b9350bfa64\nCaptyn meet page: https://daytonraiders
- .captyn.com/account/meets/cmw57c22t01b015obb85d0rko\nFamily dashboard: htt
- ps://grosskc.github.io/poppy-swim/
+DESCRIPTION:Swam\n\nEvents:\nSession 1\, Sun Dec 6: 100 Breast (111)\, 50 
+ Back (115)\, 50 Breast (117)\n200 IM relay C (101) and 200 Free relay C (1
+ 23) still need coach approval.\n\nHeat / lane:\nSunday\, Dec 6 · Session 
+ 1\n100 Breast (111)\, Heat 3\, Lane 6\n50 Back (115)\, Heat 10\, Lane 5\n5
+ 0 Breast (117)\, Heat 8\, Lane 5\n\nSession times:\n9–10 session · 2026
+ -12-06 · Deck opens 8:15 AM · Warm-up 8:35–8:55 AM (Dayton Raiders ass
+ igned lane time\; deck opens 8:15 AM) · Start 9:15 AM · Poppy is a 9–1
+ 0 swimmer. The 8 & Under session is in the afternoon.\n\nThe end time is e
+ stimated.\n\nEntry deadline: Fri\, Nov 27\, 2026\, 11:59 PM ET\; Mon\, Nov
+  30\, 2026 (host receipt deadline\; no time listed).\n\nFee: $7 per indivi
+ dual event\, $10 per relay\, plus $4 Ohio LSC and $12 facility surcharge p
+ er swimmer.\n\nMaximum 4 individual events.\n\nMeet announcement: https://
+ api.captyn.com/s3/878dfbb3-e492-429c-a86f-a99363eadef2\nHeat sheet (9–10
+ ): https://api.captyn.com/s3/66718019-0160-4c30-9f35-f508616656da\nTimelin
+ e: https://api.captyn.com/s3/e2363556-a05a-4420-8594-2bb769b7fc00\nWarm-up
+ s: https://api.captyn.com/s3/7c7090fd-dba6-4c18-bc3d-23b9350bfa64\nCaptyn 
+ meet page: https://daytonraiders.captyn.com/account/meets/cmw57c22t01b015o
+ bb85d0rko\nFamily dashboard: https://grosskc.github.io/poppy-swim/
 LOCATION:Corwin M. Nixon Aquatic Center\, Miami University\, 750 S. Oak St
  .\, Oxford\, OH 45056
 STATUS:CONFIRMED

@@ -9,13 +9,13 @@
     "profileUrl": "https://myswimapp.com/swimmer/140062",
     "ohioResultsUrl": "https://www.gomotionapp.com/team/czohlsc/page/meets/25-26-sc-scheduleresults",
     "captynUrl": "https://daytonraiders.captyn.com",
-    "lastChecked": "2026-12-07T10:08:00-05:00",
-    "lastCheckedLabel": "Dec 7, 2026, 10:08 AM ET",
-    "bestTimesAsOf": "2026-11-15",
-    "bestTimesAsOfLabel": "Nov 15, 2026",
+    "lastChecked": "2026-12-09T10:09:00-05:00",
+    "lastCheckedLabel": "Dec 9, 2026, 10:09 AM ET",
+    "bestTimesAsOf": "2026-12-06",
+    "bestTimesAsOfLabel": "Dec 6, 2026",
     "midStatesWindowStart": "2026-09-01",
-    "snapshotUpdated": "2026-12-07T10:08:00-05:00",
-    "snapshotUpdatedLabel": "Dec 7, 2026, 10:08 AM ET",
+    "snapshotUpdated": "2026-12-09T10:09:00-05:00",
+    "snapshotUpdatedLabel": "Dec 9, 2026, 10:09 AM ET",
     "masonMeet": {
       "name": "City of Mason November Invitational",
       "dates": "Nov 13–15, 2026",
@@ -368,7 +368,7 @@
           "of": 10471
         },
         "usa": {
-          "rank": 764
+          "rank": 811
         }
       }
     },
@@ -389,7 +389,7 @@
           "of": 6409
         },
         "usa": {
-          "rank": 1116
+          "rank": 1170
         }
       }
     },
@@ -410,7 +410,7 @@
           "of": 2207
         },
         "usa": {
-          "rank": 902
+          "rank": 941
         }
       }
     },
@@ -431,28 +431,22 @@
           "of": 601
         },
         "usa": {
-          "rank": 612
+          "rank": 641
         }
       }
     },
     {
       "event": "50 Back",
       "course": "SCY",
-      "time": "35.34",
-      "date": "2026-11-15",
-      "meet": "City of Mason November Invitational",
+      "time": "34.57",
+      "date": "2026-12-06",
+      "meet": "Little Elves",
       "source": "MySwimApp",
       "ranks": {
-        "ohio": {
-          "rank": 9,
-          "of": 1551
-        },
-        "centralZone": {
-          "rank": 54,
-          "of": 8990
-        },
+        "ohio": null,
+        "centralZone": null,
         "usa": {
-          "rank": 333
+          "rank": 206
         }
       }
     },
@@ -473,7 +467,7 @@
           "of": 4046
         },
         "usa": {
-          "rank": 213
+          "rank": 225
         }
       }
     },
@@ -494,28 +488,22 @@
           "of": 6004
         },
         "usa": {
-          "rank": 203
+          "rank": 217
         }
       }
     },
     {
       "event": "100 Breast",
       "course": "SCY",
-      "time": "1:25.59",
-      "date": "2026-11-15",
-      "meet": "City of Mason November Invitational",
+      "time": "1:24.91",
+      "date": "2026-12-06",
+      "meet": "Little Elves",
       "source": "MySwimApp",
       "ranks": {
-        "ohio": {
-          "rank": 4,
-          "of": 442
-        },
-        "centralZone": {
-          "rank": 35,
-          "of": 2921
-        },
+        "ohio": null,
+        "centralZone": null,
         "usa": {
-          "rank": 240
+          "rank": 218
         }
       }
     },
@@ -536,7 +524,7 @@
           "of": 4477
         },
         "usa": {
-          "rank": 365
+          "rank": 383
         }
       }
     },
@@ -557,7 +545,7 @@
           "of": 1023
         },
         "usa": {
-          "rank": 643
+          "rank": 671
         }
       }
     },
@@ -578,7 +566,7 @@
           "of": 4232
         },
         "usa": {
-          "rank": 361
+          "rank": 380
         }
       }
     },
@@ -599,7 +587,7 @@
           "of": 1300
         },
         "usa": {
-          "rank": 192
+          "rank": 205
         }
       }
     },
@@ -620,7 +608,7 @@
           "of": 4310
         },
         "usa": {
-          "rank": 526
+          "rank": 523
         }
       }
     },
@@ -641,7 +629,7 @@
           "of": 3439
         },
         "usa": {
-          "rank": 635
+          "rank": 631
         }
       }
     },
@@ -662,7 +650,7 @@
           "of": 4169
         },
         "usa": {
-          "rank": 254
+          "rank": 253
         }
       }
     },
@@ -683,7 +671,7 @@
           "of": 2650
         },
         "usa": {
-          "rank": 97
+          "rank": 96
         }
       }
     },
@@ -704,7 +692,7 @@
           "of": 3159
         },
         "usa": {
-          "rank": 121
+          "rank": 120
         }
       }
     },
@@ -725,7 +713,7 @@
           "of": 2371
         },
         "usa": {
-          "rank": 313
+          "rank": 311
         }
       }
     },
@@ -746,7 +734,7 @@
           "of": 943
         },
         "usa": {
-          "rank": 460
+          "rank": 457
         }
       }
     }
@@ -1264,6 +1252,46 @@
       "splits": [],
       "provisional": false,
       "place": 4
+    },
+    {
+      "event": "50 Free",
+      "course": "SCY",
+      "time": "31.72",
+      "date": "2026-12-06",
+      "meet": "Little Elves (relay lead-off)",
+      "source": "MySwimApp",
+      "splits": [],
+      "provisional": false
+    },
+    {
+      "event": "50 Breast",
+      "course": "SCY",
+      "time": "40.69",
+      "date": "2026-12-06",
+      "meet": "Little Elves",
+      "source": "MySwimApp",
+      "splits": [],
+      "provisional": false
+    },
+    {
+      "event": "50 Back",
+      "course": "SCY",
+      "time": "34.57",
+      "date": "2026-12-06",
+      "meet": "Little Elves",
+      "source": "MySwimApp",
+      "splits": [],
+      "provisional": false
+    },
+    {
+      "event": "100 Breast",
+      "course": "SCY",
+      "time": "1:24.91",
+      "date": "2026-12-06",
+      "meet": "Little Elves",
+      "source": "MySwimApp",
+      "splits": [],
+      "provisional": false
     }
   ],
   "seasonTargets": {
@@ -1668,8 +1696,8 @@
         }
       ],
       "poppy": {
-        "status": "entered",
-        "statusLabel": "Declared IN: 100 Breast, 50 Back, 50 Breast",
+        "status": "swam",
+        "statusLabel": "Swam",
         "events": [
           {
             "session": "Session 1, Sun Dec 6",
@@ -1728,7 +1756,7 @@
           "lane": 6,
           "seed": "1:25.59",
           "estStart": "11:03 AM",
-          "time": null,
+          "time": "1:24.91",
           "status": null
         },
         {
@@ -1746,7 +1774,7 @@
           "lane": 5,
           "seed": "35.34",
           "estStart": "11:29 AM",
-          "time": null,
+          "time": "34.57",
           "status": null
         },
         {
@@ -1764,7 +1792,7 @@
           "lane": 5,
           "seed": "39.27",
           "estStart": "11:57 AM",
-          "time": null,
+          "time": "40.69",
           "status": null
         }
       ],
