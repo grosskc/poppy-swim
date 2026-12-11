@@ -1,41 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T10:11:46-05:00",
-  "asOfDate": "2026-12-09",
+  "generatedAt": "2026-12-11T07:50:51-05:00",
+  "asOfDate": "2026-12-11",
   "dashboardUrl": "https://grosskc.github.io/poppy-swim/#meets",
   "swimmer": "Poppy",
   "swimmerFull": "Poppy Gawelek-Gross",
   "club": "Dayton Raiders",
   "mode": "deadline",
   "meet": {
-    "id": "cmuwxawbe0fas0yok1m1fqbu3",
-    "name": "2026 OH VDC SW Dayton WAVE (Virtual Distance Challenge)",
-    "shortName": "2026 OH VDC SW Dayton WAVE (Virtual Distance Challenge)",
-    "datesLabel": "Sun, Dec 20, 2026",
-    "startDate": "2026-12-20",
-    "endDate": "2026-12-20",
-    "status": "upcoming",
-    "venue": "Kettering Recreation Complex",
-    "venueShort": "Kettering Recreation Complex",
-    "address": "2900 Glengarry Rd., Kettering, OH 45420",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2900+Glengarry+Rd.%2C+Kettering%2C+OH+45420",
-    "sessions": [
-      {
-        "date": "2026-12-20",
-        "dayLabel": "Sunday, Dec 20",
-        "dayShort": "Sun",
-        "label": "Session 1",
-        "warmup": null,
-        "start": null,
-        "deckOpens": null
-      }
-    ],
+    "id": "cmw56w7ib012a13mupz44lma8",
+    "name": "Bill Houk Holiday Classic",
+    "shortName": "Houk Classic",
+    "datesLabel": "Fri–Sun, Dec 11–13, 2026",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-13",
+    "status": "in_progress",
+    "venue": "Oxford, OH",
+    "venueShort": "Oxford",
+    "address": null,
+    "mapsUrl": null,
+    "sessions": [],
     "deadline": {
-      "date": "2026-12-11",
-      "label": "Fri, Dec 11, 2026, 11:59 PM ET",
+      "date": "2026-11-29",
+      "label": "Sun, Nov 29, 2026",
       "kind": "team",
       "open": true,
-      "hostDeadlineLabel": "Mon, Dec 14, 2026, 4:00 PM ET (host receipt deadline)"
+      "hostDeadlineLabel": null
     },
     "days": [],
     "events": []

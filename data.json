@@ -9,8 +9,8 @@
     "profileUrl": "https://myswimapp.com/swimmer/140062",
     "ohioResultsUrl": "https://www.gomotionapp.com/team/czohlsc/page/meets/25-26-sc-scheduleresults",
     "captynUrl": "https://daytonraiders.captyn.com",
-    "lastChecked": "2026-12-09T10:09:00-05:00",
-    "lastCheckedLabel": "Dec 9, 2026, 10:09 AM ET",
+    "lastChecked": "2026-12-11T07:55:00-05:00",
+    "lastCheckedLabel": "Dec 11, 2026, 7:55 AM ET",
     "bestTimesAsOf": "2026-12-06",
     "bestTimesAsOfLabel": "Dec 6, 2026",
     "midStatesWindowStart": "2026-09-01",
@@ -28,8 +28,8 @@
       "metric": "MySwimApp Power Score",
       "source": "MySwimApp"
     },
-    "meetsAsOf": "2026-12-08T08:06:00-05:00",
-    "meetsAsOfLabel": "Dec 8, 2026, 8:06 AM ET",
+    "meetsAsOf": "2026-12-11T07:55:00-05:00",
+    "meetsAsOfLabel": "Dec 11, 2026, 7:55 AM ET",
     "swimsCheckedAt": "2026-12-07T05:53:00-05:00",
     "swims": {
       "checkedAtLabel": "Dec 7, 2026, 5:53 AM ET",
@@ -1830,6 +1830,22 @@
         "statusLabel": "Not eligible"
       },
       "links": [
+        {
+          "label": "Meet announcement",
+          "url": "https://api.captyn.com/s3/99690f3d-b56a-41ad-8126-c3eef35a3167"
+        },
+        {
+          "label": "Warm-up schedule",
+          "url": "https://api.captyn.com/s3/08699e99-a168-47bc-84d6-484c98c53e79"
+        },
+        {
+          "label": "DR entries by name",
+          "url": "https://api.captyn.com/s3/4463dc44-d10f-49a3-a009-d42ab09d8184"
+        },
+        {
+          "label": "DR relay lineups",
+          "url": "https://api.captyn.com/s3/3d6103a7-5dc3-4ed7-8e52-335cd6f32a43"
+        },
         {
           "label": "Captyn meet page",
           "url": "https://daytonraiders.captyn.com/account/meets/cmw56w7ib012a13mupz44lma8"
