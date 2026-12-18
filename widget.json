@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T10:03:17-05:00",
-  "asOfDate": "2026-12-16",
+  "generatedAt": "2026-12-18T08:03:18-05:00",
+  "asOfDate": "2026-12-18",
   "dashboardUrl": "https://grosskc.github.io/poppy-swim/#meets",
   "swimmer": "Poppy",
   "swimmerFull": "Poppy Gawelek-Gross",
   "club": "Dayton Raiders",
-  "mode": "deadline",
+  "mode": "entries",
   "meet": {
     "id": "cmuwxawbe0fas0yok1m1fqbu3",
     "name": "2026 OH VDC SW Dayton WAVE (Virtual Distance Challenge)",
@@ -37,7 +37,37 @@
       "open": true,
       "hostDeadlineLabel": "Mon, Dec 14, 2026, 4:00 PM ET (host receipt deadline)"
     },
-    "days": [],
-    "events": []
+    "days": [
+      {
+        "date": "2026-12-20",
+        "dayLabel": "Sunday, Dec 20",
+        "dayShort": "Sun",
+        "dayCompact": "Sun Dec 20",
+        "weekday": "sun"
+      }
+    ],
+    "events": [
+      {
+        "date": "2026-12-20",
+        "dayLabel": "Sunday, Dec 20",
+        "dayShort": "Sun",
+        "session": "Session 1",
+        "eventNumber": "102C",
+        "heat": null,
+        "lane": null,
+        "stroke": "FR",
+        "name": "500 Free",
+        "relay": false,
+        "seed": "6:59.46",
+        "best": "6:59.46",
+        "goal": {
+          "label": "A",
+          "time": "6:53.39"
+        },
+        "start": null,
+        "startAt": null,
+        "status": null
+      }
+    ]
   }
 }

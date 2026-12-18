@@ -28,8 +28,8 @@
    "metric": "MySwimApp Power Score",
    "source": "MySwimApp"
   },
-  "meetsAsOf": "2026-12-11T07:55:00-05:00",
-  "meetsAsOfLabel": "Dec 11, 2026, 7:55 AM ET",
+  "meetsAsOf": "2026-12-18T08:10:00-05:00",
+  "meetsAsOfLabel": "Dec 18, 2026, 8:10 AM ET",
   "swimsCheckedAt": "2026-12-07T05:53:00-05:00",
   "swims": {
    "checkedAtLabel": "Dec 7, 2026, 5:53 AM ET",
@@ -1912,6 +1912,10 @@
      "url": "https://api.captyn.com/s3/bbc98ca1-d896-4b0c-b624-1930c914bfba"
     },
     {
+     "label": "Meet announcement (host)",
+     "url": "https://www.gomotionapp.com/ohkcst/__eventform__/1621953_d57a1440-544c-4cfb-bf72-e4369adbab5d.pdf"
+    },
+    {
      "label": "Official meet homepage",
      "url": "https://www.gomotionapp.com/team/ohkcst/page/calendar#/team-events/upcoming/1768606"
     },
@@ -1932,7 +1936,28 @@
      "name": "500 Free",
      "seed": "6:59.46"
     }
-   ]
+   ],
+   "entries": [
+    {
+     "date": "2026-12-20",
+     "dayLabel": "Sunday, Dec 20",
+     "session": "Session 1",
+     "sessionDetail": "9-10 girls \u00b7 Kettering Recreation Complex",
+     "warmup": null,
+     "start": null,
+     "eventNumber": "102C",
+     "name": "500 Free",
+     "stroke": "Free",
+     "heat": null,
+     "lane": null,
+     "seed": "6:59.46",
+     "estStart": null,
+     "time": null,
+     "status": null
+    }
+   ],
+   "entriesSource": "Captyn declaration",
+   "entriesSourceNote": "Heat and lane are TBA: no psych sheet, timeline, or heat sheet was posted on Captyn or the host site as of Dec 18. The meet info says heat sheets will be on Meet Mobile. Warm-up and start times are still TBA."
   },
   {
    "id": "cmuww8j0j0j371ookqb5fn2vz",
@@ -2248,7 +2273,7 @@
   "enrolledSince": "2026-08-19",
   "timezone": "America/New_York",
   "seriesStart": "2026-11-16",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-18",
   "calendarName": "Poppy Swim Practice",
   "locations": {
    "DRAC": {
@@ -2328,6 +2353,97 @@
     "newEnd": "11:45",
     "location": "TBC",
     "note": "Thanksgiving schedule"
+   },
+   {
+    "date": "2026-12-21",
+    "type": "change",
+    "weekday": "Monday",
+    "start": "17:20",
+    "newStart": "12:30",
+    "newEnd": "14:00",
+    "location": "TBC",
+    "note": "Winter break schedule; Winter training schedule emailed Dec 16; location not listed"
+   },
+   {
+    "date": "2026-12-22",
+    "type": "change",
+    "weekday": "Tuesday",
+    "start": "16:50",
+    "newStart": "12:30",
+    "newEnd": "14:00",
+    "location": "TBC",
+    "note": "Winter break schedule; Winter training schedule emailed Dec 16; location not listed"
+   },
+   {
+    "date": "2026-12-23",
+    "type": "change",
+    "weekday": "Wednesday",
+    "start": "18:00",
+    "newStart": "12:30",
+    "newEnd": "14:00",
+    "location": "TBC",
+    "note": "Winter break schedule; Winter training schedule emailed Dec 16; location not listed"
+   },
+   {
+    "date": "2026-12-24",
+    "type": "cancellation",
+    "weekday": "Thursday",
+    "start": "17:30",
+    "note": "Winter break schedule: Blue is not listed on Thu Dec 24"
+   },
+   {
+    "date": "2026-12-25",
+    "type": "cancellation",
+    "weekday": "Friday",
+    "start": "18:00",
+    "note": "Winter break schedule: all groups off"
+   },
+   {
+    "date": "2026-12-28",
+    "type": "change",
+    "weekday": "Monday",
+    "start": "17:20",
+    "newStart": "12:30",
+    "newEnd": "14:00",
+    "location": "TBC",
+    "note": "Winter break schedule; Winter training schedule emailed Dec 16; location not listed"
+   },
+   {
+    "date": "2026-12-29",
+    "type": "change",
+    "weekday": "Tuesday",
+    "start": "16:50",
+    "newStart": "12:30",
+    "newEnd": "14:00",
+    "location": "TBC",
+    "note": "Winter break schedule; Winter training schedule emailed Dec 16; location not listed"
+   },
+   {
+    "date": "2026-12-30",
+    "type": "change",
+    "weekday": "Wednesday",
+    "start": "18:00",
+    "newStart": "12:30",
+    "newEnd": "14:00",
+    "location": "TBC",
+    "note": "Winter break schedule; Winter training schedule emailed Dec 16; location not listed"
+   },
+   {
+    "date": "2026-12-31",
+    "type": "change",
+    "weekday": "Thursday",
+    "start": "17:30",
+    "newStart": "12:15",
+    "newEnd": "13:45",
+    "location": "TBC",
+    "note": "Winter break schedule; Winter training schedule emailed Dec 16; location not listed"
+   },
+   {
+    "date": "2027-01-01",
+    "type": "cancellation",
+    "weekday": "Friday",
+    "start": "18:00",
+    "note": "Winter break schedule: all groups off"
    }
   ]
  }

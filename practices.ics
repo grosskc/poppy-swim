@@ -33,10 +33,12 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · DRAC
 DTSTART;TZID=America/New_York:20261116T172000
 DTEND;TZID=America/New_York:20261116T185000
-DTSTAMP:20261216T150317Z
+DTSTAMP:20261218T130329Z
 UID:practice-blue-monday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
+EXDATE;TZID=America/New_York:20261221T172000
+EXDATE;TZID=America/New_York:20261228T172000
 CATEGORIES:Practice
 CLASS:PUBLIC
 DESCRIPTION:Blue Group practice\, ages 8–11. Dayton Raiders. Dayton Raid
@@ -51,10 +53,12 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · DRAC
 DTSTART;TZID=America/New_York:20261117T165000
 DTEND;TZID=America/New_York:20261117T182000
-DTSTAMP:20261216T150317Z
+DTSTAMP:20261218T130329Z
 UID:practice-blue-tuesday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
+EXDATE;TZID=America/New_York:20261222T165000
+EXDATE;TZID=America/New_York:20261229T165000
 CATEGORIES:Practice
 CLASS:PUBLIC
 DESCRIPTION:Blue Group practice\, ages 8–11. Dayton Raiders. Dayton Raid
@@ -69,11 +73,13 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Wright State
 DTSTART;TZID=America/New_York:20261118T180000
 DTEND;TZID=America/New_York:20261118T193000
-DTSTAMP:20261216T150317Z
+DTSTAMP:20261218T130329Z
 UID:practice-blue-wednesday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
 EXDATE;TZID=America/New_York:20261125T180000
+EXDATE;TZID=America/New_York:20261223T180000
+EXDATE;TZID=America/New_York:20261230T180000
 CATEGORIES:Practice
 CLASS:PUBLIC
 DESCRIPTION:Blue Group practice\, ages 8–11. Dayton Raiders. Wright Stat
@@ -88,10 +94,12 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · DRAC
 DTSTART;TZID=America/New_York:20261119T173000
 DTEND;TZID=America/New_York:20261119T190000
-DTSTAMP:20261216T150317Z
+DTSTAMP:20261218T130329Z
 UID:practice-blue-thursday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
+EXDATE;TZID=America/New_York:20261224T173000
+EXDATE;TZID=America/New_York:20261231T173000
 CATEGORIES:Practice
 CLASS:PUBLIC
 DESCRIPTION:Blue Group practice\, ages 8–11. Dayton Raiders. Dayton Raid
@@ -106,10 +114,12 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Wright State
 DTSTART;TZID=America/New_York:20261120T180000
 DTEND;TZID=America/New_York:20261120T193000
-DTSTAMP:20261216T150317Z
+DTSTAMP:20261218T130329Z
 UID:practice-blue-friday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
+EXDATE;TZID=America/New_York:20261225T180000
+EXDATE;TZID=America/New_York:20270101T180000
 EXDATE;TZID=America/New_York:20261127T180000
 CATEGORIES:Practice
 CLASS:PUBLIC
@@ -125,7 +135,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261125T101500
 DTEND;TZID=America/New_York:20261125T114500
-DTSTAMP:20261216T150317Z
+DTSTAMP:20261218T130329Z
 UID:practice-blue-wednesday-20261125@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -140,12 +150,124 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261127T101500
 DTEND;TZID=America/New_York:20261127T114500
-DTSTAMP:20261216T150317Z
+DTSTAMP:20261218T130329Z
 UID:practice-blue-friday-20261127@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
 CLASS:PUBLIC
 DESCRIPTION:Blue Group practice (schedule change). Thanksgiving schedule.
+LOCATION:Location TBC (see coach email)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+URL:https://grosskc.github.io/poppy-swim/practices.ics
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Swim practice (Blue) · Location TBC
+DTSTART;TZID=America/New_York:20261221T123000
+DTEND;TZID=America/New_York:20261221T140000
+DTSTAMP:20261218T130329Z
+UID:practice-blue-monday-20261221@poppy-swim.grosskc.github.io
+SEQUENCE:0
+CATEGORIES:Practice
+CLASS:PUBLIC
+DESCRIPTION:Blue Group practice (schedule change). Winter break schedule\;
+  Winter training schedule emailed Dec 16\; location not listed.
+LOCATION:Location TBC (see coach email)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+URL:https://grosskc.github.io/poppy-swim/practices.ics
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Swim practice (Blue) · Location TBC
+DTSTART;TZID=America/New_York:20261222T123000
+DTEND;TZID=America/New_York:20261222T140000
+DTSTAMP:20261218T130329Z
+UID:practice-blue-tuesday-20261222@poppy-swim.grosskc.github.io
+SEQUENCE:0
+CATEGORIES:Practice
+CLASS:PUBLIC
+DESCRIPTION:Blue Group practice (schedule change). Winter break schedule\;
+  Winter training schedule emailed Dec 16\; location not listed.
+LOCATION:Location TBC (see coach email)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+URL:https://grosskc.github.io/poppy-swim/practices.ics
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Swim practice (Blue) · Location TBC
+DTSTART;TZID=America/New_York:20261223T123000
+DTEND;TZID=America/New_York:20261223T140000
+DTSTAMP:20261218T130329Z
+UID:practice-blue-wednesday-20261223@poppy-swim.grosskc.github.io
+SEQUENCE:0
+CATEGORIES:Practice
+CLASS:PUBLIC
+DESCRIPTION:Blue Group practice (schedule change). Winter break schedule\;
+  Winter training schedule emailed Dec 16\; location not listed.
+LOCATION:Location TBC (see coach email)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+URL:https://grosskc.github.io/poppy-swim/practices.ics
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Swim practice (Blue) · Location TBC
+DTSTART;TZID=America/New_York:20261228T123000
+DTEND;TZID=America/New_York:20261228T140000
+DTSTAMP:20261218T130329Z
+UID:practice-blue-monday-20261228@poppy-swim.grosskc.github.io
+SEQUENCE:0
+CATEGORIES:Practice
+CLASS:PUBLIC
+DESCRIPTION:Blue Group practice (schedule change). Winter break schedule\;
+  Winter training schedule emailed Dec 16\; location not listed.
+LOCATION:Location TBC (see coach email)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+URL:https://grosskc.github.io/poppy-swim/practices.ics
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Swim practice (Blue) · Location TBC
+DTSTART;TZID=America/New_York:20261229T123000
+DTEND;TZID=America/New_York:20261229T140000
+DTSTAMP:20261218T130329Z
+UID:practice-blue-tuesday-20261229@poppy-swim.grosskc.github.io
+SEQUENCE:0
+CATEGORIES:Practice
+CLASS:PUBLIC
+DESCRIPTION:Blue Group practice (schedule change). Winter break schedule\;
+  Winter training schedule emailed Dec 16\; location not listed.
+LOCATION:Location TBC (see coach email)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+URL:https://grosskc.github.io/poppy-swim/practices.ics
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Swim practice (Blue) · Location TBC
+DTSTART;TZID=America/New_York:20261230T123000
+DTEND;TZID=America/New_York:20261230T140000
+DTSTAMP:20261218T130329Z
+UID:practice-blue-wednesday-20261230@poppy-swim.grosskc.github.io
+SEQUENCE:0
+CATEGORIES:Practice
+CLASS:PUBLIC
+DESCRIPTION:Blue Group practice (schedule change). Winter break schedule\;
+  Winter training schedule emailed Dec 16\; location not listed.
+LOCATION:Location TBC (see coach email)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+URL:https://grosskc.github.io/poppy-swim/practices.ics
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Swim practice (Blue) · Location TBC
+DTSTART;TZID=America/New_York:20261231T121500
+DTEND;TZID=America/New_York:20261231T134500
+DTSTAMP:20261218T130329Z
+UID:practice-blue-thursday-20261231@poppy-swim.grosskc.github.io
+SEQUENCE:0
+CATEGORIES:Practice
+CLASS:PUBLIC
+DESCRIPTION:Blue Group practice (schedule change). Winter break schedule\;
+  Winter training schedule emailed Dec 16\; location not listed.
 LOCATION:Location TBC (see coach email)
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -198,9 +320,9 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: Little Elves
 DTSTART;TZID=America/New_York:20261206T081500
 DTEND;TZID=America/New_York:20261206T121500
-DTSTAMP:2026-12-16 15:03:17+00:00
+DTSTAMP:2026-12-18 13:03:29+00:00
 UID:meet-cmw57c22t01b015obb85d0rko@poppy-swim
-SEQUENCE:8
+SEQUENCE:9
 CATEGORIES:Meet
 CLASS:PUBLIC
 DESCRIPTION:Swam\n\nEvents:\nSession 1\, Sun Dec 6: 100 Breast (111)\, 50 
@@ -256,21 +378,24 @@ SUMMARY:Poppy meet: 2026 OH VDC SW Dayton WAVE (Virtual Distance Challenge
  )
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:2026-12-08 13:08:14+00:00
+DTSTAMP:2026-12-18 13:03:29+00:00
 UID:meet-cmuwxawbe0fas0yok1m1fqbu3@poppy-swim
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Meet
 CLASS:PUBLIC
 DESCRIPTION:Declared IN: 500 Free\n\nEvents:\nSession 1\, Sun Dec 20: 500 
- Free (102C)\n\nSession times:\nSession 1 · 2026-12-20 · Warm-ups TBA\, i
- n the morning.\n\nEntry deadline: Fri\, Dec 11\, 2026\, 11:59 PM ET\; Mon
- \, Dec 14\, 2026\, 4:00 PM ET (host receipt deadline).\n\nFee: $10 per ind
- ividual event\, plus $4 Ohio LSC surcharge and $5 facility fee per swimmer
- .\n\nMeet info: https://api.captyn.com/s3/bbc98ca1-d896-4b0c-b624-1930c914
- bfba\nOfficial meet homepage: https://www.gomotionapp.com/team/ohkcst/page
- /calendar#/team-events/upcoming/1768606\nCaptyn meet page: https://daytonr
- aiders.captyn.com/account/meets/cmx2awwqq089d1cogr3qulesk\nFamily dashboar
- d: https://grosskc.github.io/poppy-swim/
+ Free (102C)\n\nHeat / lane:\nSunday\, Dec 20 · Session 1\n500 Free (102C)
+ \n\nSession times:\nSession 1 · 2026-12-20 · Warm-ups TBA\, in the morni
+ ng.\n\nEntry deadline: Fri\, Dec 11\, 2026\, 11:59 PM ET\; Mon\, Dec 14\, 
+ 2026\, 4:00 PM ET (host receipt deadline).\n\nFee: $10 per individual even
+ t\, plus $4 Ohio LSC surcharge and $5 facility fee per swimmer.\n\nMeet in
+ fo: https://api.captyn.com/s3/bbc98ca1-d896-4b0c-b624-1930c914bfba\nMeet a
+ nnouncement (host): https://www.gomotionapp.com/ohkcst/__eventform__/16219
+ 53_d57a1440-544c-4cfb-bf72-e4369adbab5d.pdf\nOfficial meet homepage: https
+ ://www.gomotionapp.com/team/ohkcst/page/calendar#/team-events/upcoming/176
+ 8606\nCaptyn meet page: https://daytonraiders.captyn.com/account/meets/cmx
+ 2awwqq089d1cogr3qulesk\nFamily dashboard: https://grosskc.github.io/poppy-
+ swim/
 LOCATION:Kettering Recreation Complex\, 2900 Glengarry Rd.\, Kettering\, O
  H 45420
 STATUS:CONFIRMED
@@ -415,26 +540,5 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 URL:https://daytonraiders.captyn.com/account/meets/cmu4ijvnj0scv1cn1xyugk9
  56
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Poppy meet: Payson's Journey Memorial
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261019
-DTSTAMP:2026-12-02 12:05:01+00:00
-UID:meet-cmu9y616c035n0xmvugltb04k@poppy-swim
-SEQUENCE:0
-CATEGORIES:Meet
-CLASS:PUBLIC
-DESCRIPTION:Swam\n\nResults PDF: https://www.gomotionapp.com/czohlsc/UserF
- iles/File/Meets/2026-2027%20SC%20Season/Results/2026-paysons-journey-memor
- ial-swim-meet-results_029507.pdf\nResults zip: https://www.gomotionapp.com
- /czohlsc/UserFiles/File/Meets/2026-2027%20SC%20Season/Results/meet-results
- -2026-oh-dr-payson-s-journey-memorial-meet-16oct2026-no-dobs_099083.zip\nC
- aptyn meet page: https://daytonraiders.captyn.com/account/meets/cmu9y616c0
- 35n0xmvugltb04k\nFamily dashboard: https://grosskc.github.io/poppy-swim/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-URL:https://daytonraiders.captyn.com/account/meets/cmu9y616c035n0xmvugltb0
- 4k
 END:VEVENT
 END:VCALENDAR
