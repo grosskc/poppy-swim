@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T08:03:18-05:00",
-  "asOfDate": "2026-12-18",
+  "generatedAt": "2026-12-20T08:54:27-05:00",
+  "asOfDate": "2026-12-20",
   "dashboardUrl": "https://grosskc.github.io/poppy-swim/#meets",
   "swimmer": "Poppy",
   "swimmerFull": "Poppy Gawelek-Gross",
@@ -14,7 +14,7 @@
     "datesLabel": "Sun, Dec 20, 2026",
     "startDate": "2026-12-20",
     "endDate": "2026-12-20",
-    "status": "upcoming",
+    "status": "in_progress",
     "venue": "Kettering Recreation Complex",
     "venueShort": "Kettering Recreation Complex",
     "address": "2900 Glengarry Rd., Kettering, OH 45420",
@@ -24,9 +24,18 @@
         "date": "2026-12-20",
         "dayLabel": "Sunday, Dec 20",
         "dayShort": "Sun",
-        "label": "Session 1",
+        "label": "Session 1 — 1650 Free (Event 101)",
+        "warmup": "6:45 AM",
+        "start": "7:10 AM",
+        "deckOpens": null
+      },
+      {
+        "date": "2026-12-20",
+        "dayLabel": "Sunday, Dec 20",
+        "dayShort": "Sun",
+        "label": "Session 2 — 500 Free (Event 102)",
         "warmup": null,
-        "start": null,
+        "start": "10:00 AM",
         "deckOpens": null
       }
     ],
@@ -51,10 +60,10 @@
         "date": "2026-12-20",
         "dayLabel": "Sunday, Dec 20",
         "dayShort": "Sun",
-        "session": "Session 1",
+        "session": "Session 2",
         "eventNumber": "102C",
-        "heat": null,
-        "lane": null,
+        "heat": 5,
+        "lane": 3,
         "stroke": "FR",
         "name": "500 Free",
         "relay": false,
@@ -64,8 +73,8 @@
           "label": "A",
           "time": "6:53.39"
         },
-        "start": null,
-        "startAt": null,
+        "start": "~10:28 AM",
+        "startAt": "2026-12-20T10:28:00-05:00",
         "status": null
       }
     ]

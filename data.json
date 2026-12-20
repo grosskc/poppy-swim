@@ -28,8 +28,8 @@
    "metric": "MySwimApp Power Score",
    "source": "MySwimApp"
   },
-  "meetsAsOf": "2026-12-18T08:10:00-05:00",
-  "meetsAsOfLabel": "Dec 18, 2026, 8:10 AM ET",
+  "meetsAsOf": "2026-12-20T08:54:00-05:00",
+  "meetsAsOfLabel": "Dec 20, 2026, 8:54 AM ET",
   "swimsCheckedAt": "2026-12-07T05:53:00-05:00",
   "swims": {
    "checkedAtLabel": "Dec 7, 2026, 5:53 AM ET",
@@ -1875,11 +1875,18 @@
    },
    "sessions": [
     {
-     "label": "Session 1",
+     "label": "Session 1 \u2014 1650 Free (Event 101)",
+     "date": "2026-12-20",
+     "warmup": "6:45 AM",
+     "start": "7:10 AM",
+     "notes": "Estimated end 9:36 AM. 6 heats, 44 swimmers."
+    },
+    {
+     "label": "Session 2 \u2014 500 Free (Event 102)",
      "date": "2026-12-20",
      "warmup": null,
-     "start": null,
-     "notes": "Warm-ups TBA, in the morning."
+     "start": "10:00 AM",
+     "notes": "Estimated end 11:30 AM. 11 heats, 78 swimmers."
     }
    ],
    "eligibility": {
@@ -1899,7 +1906,7 @@
     "statusLabel": "Declared IN: 500 Free",
     "events": [
      {
-      "session": "Session 1, Sun Dec 20",
+      "session": "Session 2, Sun Dec 20",
       "items": [
        "500 Free"
       ]
@@ -1918,6 +1925,14 @@
     {
      "label": "Official meet homepage",
      "url": "https://www.gomotionapp.com/team/ohkcst/page/calendar#/team-events/upcoming/1768606"
+    },
+    {
+     "label": "Timeline (draft2)",
+     "url": "https://www.gomotionapp.com/ohkcst/__eventform__/1630794_338491a6-709a-43dc-a35a-3a4047d3c6b8.pdf"
+    },
+    {
+     "label": "Heat sheet (draft2)",
+     "url": "https://www.gomotionapp.com/ohkcst/__eventform__/1630795_24d1b393-adfd-44bd-bee1-cd59eb194bdc.pdf"
     },
     {
      "label": "Captyn meet page",
@@ -1941,23 +1956,24 @@
     {
      "date": "2026-12-20",
      "dayLabel": "Sunday, Dec 20",
-     "session": "Session 1",
-     "sessionDetail": "9-10 girls \u00b7 Kettering Recreation Complex",
-     "warmup": null,
-     "start": null,
+     "session": "Session 2",
+     "sessionDetail": "500 Free \u00b7 Kettering Recreation Complex",
+     "warmup": "6:45 AM",
+     "start": "10:00 AM",
      "eventNumber": "102C",
      "name": "500 Free",
      "stroke": "Free",
-     "heat": null,
-     "lane": null,
+     "heat": 5,
+     "lane": 3,
      "seed": "6:59.46",
-     "estStart": null,
+     "estStart": "~10:28 AM",
      "time": null,
-     "status": null
+     "status": null,
+     "heatLaneSource": "host draft2 heat sheet"
     }
    ],
-   "entriesSource": "Captyn declaration",
-   "entriesSourceNote": "Heat and lane are TBA: no psych sheet, timeline, or heat sheet was posted on Captyn or the host site as of Dec 18. The meet info says heat sheets will be on Meet Mobile. Warm-up and start times are still TBA."
+   "entriesSource": "host draft2 heat sheet and timeline",
+   "entriesSourceNote": "Heat and lane are from the host's draft2 heat sheet; a draft heat sheet could change before the session. Est. start ~10:28 AM is between Heat 4 (10:21 AM) and Heat 6 (10:36 AM) on the timeline."
   },
   {
    "id": "cmuww8j0j0j371ookqb5fn2vz",
