@@ -9,16 +9,16 @@
   "profileUrl": "https://myswimapp.com/swimmer/140062",
   "ohioResultsUrl": "https://www.gomotionapp.com/team/czohlsc/page/meets/25-26-sc-scheduleresults",
   "captynUrl": "https://daytonraiders.captyn.com",
-  "lastChecked": "2026-12-16T10:03-05:00",
-  "lastCheckedLabel": "Dec 16, 2026, 10:03 AM ET",
-  "bestTimesAsOf": "2026-12-06",
-  "bestTimesAsOfLabel": "Dec 6, 2026",
+  "lastChecked": "2026-12-21T10:04-05:00",
+  "lastCheckedLabel": "Dec 21, 2026, 10:04 AM ET",
+  "bestTimesAsOf": "2026-12-20",
+  "bestTimesAsOfLabel": "Dec 20, 2026",
   "midStatesWindowStart": "2026-09-01",
-  "snapshotUpdated": "2026-12-16T10:03-05:00",
-  "snapshotUpdatedLabel": "Dec 16, 2026, 10:03 AM ET",
+  "snapshotUpdated": "2026-12-21T10:04-05:00",
+  "snapshotUpdatedLabel": "Dec 21, 2026, 10:04 AM ET",
   "masonMeet": {
    "name": "City of Mason November Invitational",
-   "dates": "Nov 13\u201315, 2026",
+   "dates": "Nov 13–15, 2026",
    "resultsPosted": true
   },
   "zonesReadiness": {
@@ -368,7 +368,7 @@
      "of": 10471
     },
     "usa": {
-     "rank": 884
+     "rank": 890
     }
    }
   },
@@ -389,7 +389,7 @@
      "of": 6409
     },
     "usa": {
-     "rank": 1264
+     "rank": 1248
     }
    }
   },
@@ -410,28 +410,22 @@
      "of": 2207
     },
     "usa": {
-     "rank": 996
+     "rank": 1009
     }
    }
   },
   {
    "event": "500 Free",
    "course": "SCY",
-   "time": "6:59.46",
-   "date": "2026-11-08",
-   "meet": "CSC Fall Frenzy",
+   "time": "6:59.21",
+   "date": "2026-12-20",
+   "meet": "Virtual Distance Meet",
    "source": "MySwimApp",
    "ranks": {
-    "ohio": {
-     "rank": 6,
-     "of": 87
-    },
-    "centralZone": {
-     "rank": 96,
-     "of": 601
-    },
+    "ohio": null,
+    "centralZone": null,
     "usa": {
-     "rank": 666
+     "rank": 643
     }
    }
   },
@@ -446,7 +440,7 @@
     "ohio": null,
     "centralZone": null,
     "usa": {
-     "rank": 234
+     "rank": 237
     }
    }
   },
@@ -467,7 +461,7 @@
      "of": 4046
     },
     "usa": {
-     "rank": 271
+     "rank": 162
     }
    }
   },
@@ -488,7 +482,7 @@
      "of": 6004
     },
     "usa": {
-     "rank": 254
+     "rank": 265
     }
    }
   },
@@ -503,7 +497,7 @@
     "ohio": null,
     "centralZone": null,
     "usa": {
-     "rank": 233
+     "rank": 195
     }
    }
   },
@@ -524,7 +518,7 @@
      "of": 4477
     },
     "usa": {
-     "rank": 411
+     "rank": 422
     }
    }
   },
@@ -545,7 +539,7 @@
      "of": 1023
     },
     "usa": {
-     "rank": 733
+     "rank": 740
     }
    }
   },
@@ -566,7 +560,7 @@
      "of": 4232
     },
     "usa": {
-     "rank": 418
+     "rank": 420
     }
    }
   },
@@ -587,7 +581,7 @@
      "of": 1300
     },
     "usa": {
-     "rank": 236
+     "rank": 202
     }
    }
   },
@@ -608,7 +602,7 @@
      "of": 4310
     },
     "usa": {
-     "rank": 498
+     "rank": 488
     }
    }
   },
@@ -629,28 +623,22 @@
      "of": 3439
     },
     "usa": {
-     "rank": 608
+     "rank": 593
     }
    }
   },
   {
    "event": "50 Back",
    "course": "LCM",
-   "time": "40.64",
-   "date": "2026-06-19",
+   "time": "39.37",
+   "date": "2026-07-23",
    "meet": null,
    "source": "MySwimApp",
    "ranks": {
-    "ohio": {
-     "rank": 8,
-     "of": 517
-    },
-    "centralZone": {
-     "rank": 60,
-     "of": 4169
-    },
+    "ohio": null,
+    "centralZone": null,
     "usa": {
-     "rank": 241
+     "rank": 109
     }
    }
   },
@@ -671,28 +659,22 @@
      "of": 2650
     },
     "usa": {
-     "rank": 94
+     "rank": 85
     }
    }
   },
   {
    "event": "50 Breast",
    "course": "LCM",
-   "time": "44.69",
-   "date": "2026-07-30",
+   "time": "43.59",
+   "date": "2026-07-23",
    "meet": null,
    "source": "MySwimApp",
    "ranks": {
-    "ohio": {
-     "rank": 2,
-     "of": 410
-    },
-    "centralZone": {
-     "rank": 29,
-     "of": 3159
-    },
+    "ohio": null,
+    "centralZone": null,
     "usa": {
-     "rank": 114
+     "rank": 70
     }
    }
   },
@@ -713,7 +695,7 @@
      "of": 2371
     },
     "usa": {
-     "rank": 291
+     "rank": 288
     }
    }
   },
@@ -734,7 +716,22 @@
      "of": 943
     },
     "usa": {
-     "rank": 442
+     "rank": 431
+    }
+   }
+  },
+  {
+   "event": "100 Breast",
+   "course": "LCM",
+   "time": "1:39.74",
+   "date": "2026-07-23",
+   "meet": null,
+   "source": "MySwimApp",
+   "ranks": {
+    "ohio": null,
+    "centralZone": null,
+    "usa": {
+     "rank": 169
     }
    }
   }
@@ -825,9 +822,9 @@
   },
   "notes": [
    "6-event cap: each swimmer can apply in at most six events, and the fastest girls are top 4 in more than six, so some spots will open up.",
-   "50 Back (115) and 50 Breast (117) are close together, with one boys\u2019 event between them."
+   "50 Back (115) and 50 Breast (117) are close together, with one boys’ event between them."
   ],
-  "rankNote": "Ohio ranks are unofficial counts of Ohio 10&U girls\u2019 short-course times since Sept 1, from posted results. Gap is to the 4th-fastest other girl. Later meets and results not yet posted can change them.",
+  "rankNote": "Ohio ranks are unofficial counts of Ohio 10&U girls’ short-course times since Sept 1, from posted results. Gap is to the 4th-fastest other girl. Later meets and results not yet posted can change them.",
   "deadlineLabel": "Fri, Nov 27, 2026, 11:59 PM ET"
  },
  "swimHistory": [
@@ -1301,6 +1298,46 @@
     }
    ],
    "provisional": false
+  },
+  {
+   "event": "50 Back",
+   "course": "LCM",
+   "time": "39.37",
+   "date": "2026-07-23",
+   "meet": null,
+   "source": "MySwimApp",
+   "splits": [],
+   "provisional": false
+  },
+  {
+   "event": "50 Breast",
+   "course": "LCM",
+   "time": "43.59",
+   "date": "2026-07-23",
+   "meet": null,
+   "source": "MySwimApp",
+   "splits": [],
+   "provisional": false
+  },
+  {
+   "event": "100 Breast",
+   "course": "LCM",
+   "time": "1:39.74",
+   "date": "2026-07-23",
+   "meet": null,
+   "source": "MySwimApp",
+   "splits": [],
+   "provisional": false
+  },
+  {
+   "event": "500 Free",
+   "course": "SCY",
+   "time": "6:59.21",
+   "date": "2026-12-20",
+   "meet": "Virtual Distance Meet",
+   "source": "MySwimApp",
+   "splits": [],
+   "provisional": false
   }
  ],
  "seasonTargets": {
@@ -1310,23 +1347,23 @@
   },
   "midStates": {
    "name": "Mid-States",
-   "date": "Jan 9\u201310, 2027"
+   "date": "Jan 9–10, 2027"
   },
   "ohioJcs": {
    "name": "Ohio JCs",
-   "date": "Mar 10\u201315, 2027",
+   "date": "Mar 10–15, 2027",
    "place": "SPIRE, Geneva OH"
   },
   "zones": {
    "name": "Zones (LCM)",
-   "date": "Aug 5\u20138, 2027"
+   "date": "Aug 5–8, 2027"
   }
  },
  "meets": [
   {
    "id": "cmu9z1nch03wgt4n37fe1r57i",
    "name": "City of Mason November Invitational",
-   "datesLabel": "Fri\u2013Sun, Nov 13\u201315, 2026",
+   "datesLabel": "Fri–Sun, Nov 13–15, 2026",
    "startDate": "2026-11-13",
    "endDate": "2026-11-15",
    "sanction": "OH-27SC-47",
@@ -1338,23 +1375,23 @@
    },
    "sessions": [
     {
-     "label": "Saturday Session 6 \u2014 10 & Under, North pool",
+     "label": "Saturday Session 6 — 10 & Under, North pool",
      "date": "2026-11-14",
-     "warmup": "11:15\u201312:10 PM",
+     "warmup": "11:15–12:10 PM",
      "start": "12:15 PM",
-     "notes": "Dayton Raiders assigned North pool lanes 3\u20134."
+     "notes": "Dayton Raiders assigned North pool lanes 3–4."
     },
     {
-     "label": "Sunday Session 11 \u2014 10 & Under, North pool",
+     "label": "Sunday Session 11 — 10 & Under, North pool",
      "date": "2026-11-15",
-     "warmup": "11:30\u201312:25 PM",
+     "warmup": "11:30–12:25 PM",
      "start": "12:30 PM",
-     "notes": "Dayton Raiders assigned North pool lanes 3\u20134."
+     "notes": "Dayton Raiders assigned North pool lanes 3–4."
     }
    ],
    "eligibility": {
     "eligible": true,
-    "label": "Eligible \u2014 she was entered and swam."
+    "label": "Eligible — she was entered and swam."
    },
    "entry": {
     "maxEventsLabel": "10 & Under: 4 individual events and 1 relay per day, maximum 10 individual and 2 relays for the meet",
@@ -1393,8 +1430,8 @@
      "date": "2026-11-14",
      "dayLabel": "Saturday, Nov 14",
      "session": "Session 6",
-     "sessionDetail": "10 & Under \u00b7 North pool",
-     "warmup": "11:15\u201312:10 PM",
+     "sessionDetail": "10 & Under · North pool",
+     "warmup": "11:15–12:10 PM",
      "start": "12:15 PM",
      "eventNumber": "231",
      "name": "200 Free Relay",
@@ -1412,8 +1449,8 @@
      "date": "2026-11-14",
      "dayLabel": "Saturday, Nov 14",
      "session": "Session 6",
-     "sessionDetail": "10 & Under \u00b7 North pool",
-     "warmup": "11:15\u201312:10 PM",
+     "sessionDetail": "10 & Under · North pool",
+     "warmup": "11:15–12:10 PM",
      "start": "12:15 PM",
      "eventNumber": "237",
      "name": "100 Back",
@@ -1432,8 +1469,8 @@
      "date": "2026-11-14",
      "dayLabel": "Saturday, Nov 14",
      "session": "Session 6",
-     "sessionDetail": "10 & Under \u00b7 North pool",
-     "warmup": "11:15\u201312:10 PM",
+     "sessionDetail": "10 & Under · North pool",
+     "warmup": "11:15–12:10 PM",
      "start": "12:15 PM",
      "eventNumber": "243",
      "name": "100 Fly",
@@ -1449,8 +1486,8 @@
      "date": "2026-11-14",
      "dayLabel": "Saturday, Nov 14",
      "session": "Session 6",
-     "sessionDetail": "10 & Under \u00b7 North pool",
-     "warmup": "11:15\u201312:10 PM",
+     "sessionDetail": "10 & Under · North pool",
+     "warmup": "11:15–12:10 PM",
      "start": "12:15 PM",
      "eventNumber": "253",
      "name": "50 Breast",
@@ -1468,8 +1505,8 @@
      "date": "2026-11-14",
      "dayLabel": "Saturday, Nov 14",
      "session": "Session 6",
-     "sessionDetail": "10 & Under \u00b7 North pool",
-     "warmup": "11:15\u201312:10 PM",
+     "sessionDetail": "10 & Under · North pool",
+     "warmup": "11:15–12:10 PM",
      "start": "12:15 PM",
      "eventNumber": "257",
      "name": "100 IM",
@@ -1487,8 +1524,8 @@
      "date": "2026-11-15",
      "dayLabel": "Sunday, Nov 15",
      "session": "Session 11",
-     "sessionDetail": "10 & Under \u00b7 North pool",
-     "warmup": "11:30\u201312:25 PM",
+     "sessionDetail": "10 & Under · North pool",
+     "warmup": "11:30–12:25 PM",
      "start": "12:30 PM",
      "eventNumber": "337",
      "name": "200 Medley Relay",
@@ -1502,14 +1539,14 @@
      "place": 1,
      "provisional": false,
      "relay": true,
-     "team": "A \u2014 Dayton Raider Swim Club"
+     "team": "A — Dayton Raider Swim Club"
     },
     {
      "date": "2026-11-15",
      "dayLabel": "Sunday, Nov 15",
      "session": "Session 11",
-     "sessionDetail": "10 & Under \u00b7 North pool",
-     "warmup": "11:30\u201312:25 PM",
+     "sessionDetail": "10 & Under · North pool",
+     "warmup": "11:30–12:25 PM",
      "start": "12:30 PM",
      "eventNumber": "343",
      "name": "50 Fly",
@@ -1527,8 +1564,8 @@
      "date": "2026-11-15",
      "dayLabel": "Sunday, Nov 15",
      "session": "Session 11",
-     "sessionDetail": "10 & Under \u00b7 North pool",
-     "warmup": "11:30\u201312:25 PM",
+     "sessionDetail": "10 & Under · North pool",
+     "warmup": "11:30–12:25 PM",
      "start": "12:30 PM",
      "eventNumber": "349",
      "name": "100 Breast",
@@ -1546,8 +1583,8 @@
      "date": "2026-11-15",
      "dayLabel": "Sunday, Nov 15",
      "session": "Session 11",
-     "sessionDetail": "10 & Under \u00b7 North pool",
-     "warmup": "11:30\u201312:25 PM",
+     "sessionDetail": "10 & Under · North pool",
+     "warmup": "11:30–12:25 PM",
      "start": "12:30 PM",
      "eventNumber": "359",
      "name": "50 Back",
@@ -1610,7 +1647,7 @@
      "heat": 2,
      "lane": 5,
      "seed": "2:17.18",
-     "team": "A \u2014 Dayton Raider Swim Club",
+     "team": "A — Dayton Raider Swim Club",
      "provisional": false
     }
    ]
@@ -1631,17 +1668,17 @@
    },
    "sessions": [
     {
-     "label": "9\u201310 session",
+     "label": "9–10 session",
      "date": "2026-12-06",
      "deckOpens": "8:15 AM",
-     "warmup": "8:35\u20138:55 AM (Dayton Raiders assigned lane time; deck opens 8:15 AM)",
+     "warmup": "8:35–8:55 AM (Dayton Raiders assigned lane time; deck opens 8:15 AM)",
      "start": "9:15 AM",
-     "notes": "Poppy is a 9\u201310 swimmer. The 8 & Under session is in the afternoon."
+     "notes": "Poppy is a 9–10 swimmer. The 8 & Under session is in the afternoon."
     }
    ],
    "eligibility": {
     "eligible": true,
-    "label": "Eligible \u2014 10 & Under invitational"
+    "label": "Eligible — 10 & Under invitational"
    },
    "entry": {
     "maxEventsLabel": "Maximum 4 individual events",
@@ -1733,7 +1770,7 @@
      "url": "https://api.captyn.com/s3/878dfbb3-e492-429c-a86f-a99363eadef2"
     },
     {
-     "label": "Heat sheet (9\u201310)",
+     "label": "Heat sheet (9–10)",
      "url": "https://api.captyn.com/s3/66718019-0160-4c30-9f35-f508616656da"
     },
     {
@@ -1754,8 +1791,8 @@
      "date": "2026-12-06",
      "dayLabel": "Sunday, Dec 6",
      "session": "Session 1",
-     "sessionDetail": "9\u201310 \u00b7 Miami University Aquatic Center",
-     "warmup": "8:35\u20138:55 AM",
+     "sessionDetail": "9–10 · Miami University Aquatic Center",
+     "warmup": "8:35–8:55 AM",
      "start": "9:15 AM",
      "heatLaneSource": "posted heat sheet PDF",
      "eventNumber": "111",
@@ -1772,8 +1809,8 @@
      "date": "2026-12-06",
      "dayLabel": "Sunday, Dec 6",
      "session": "Session 1",
-     "sessionDetail": "9\u201310 \u00b7 Miami University Aquatic Center",
-     "warmup": "8:35\u20138:55 AM",
+     "sessionDetail": "9–10 · Miami University Aquatic Center",
+     "warmup": "8:35–8:55 AM",
      "start": "9:15 AM",
      "heatLaneSource": "posted heat sheet PDF",
      "eventNumber": "115",
@@ -1790,8 +1827,8 @@
      "date": "2026-12-06",
      "dayLabel": "Sunday, Dec 6",
      "session": "Session 1",
-     "sessionDetail": "9\u201310 \u00b7 Miami University Aquatic Center",
-     "warmup": "8:35\u20138:55 AM",
+     "sessionDetail": "9–10 · Miami University Aquatic Center",
+     "warmup": "8:35–8:55 AM",
      "start": "9:15 AM",
      "heatLaneSource": "posted heat sheet PDF",
      "eventNumber": "117",
@@ -1806,13 +1843,13 @@
     }
    ],
    "entriesSource": "posted heat sheet PDF",
-   "entriesSourceNote": "Heats and lanes are from the heat sheet posted Dec 3 (9\u201310 session). Est. start is the event start time on the published session timeline, not her heat time. Heat order can change on deck.",
+   "entriesSourceNote": "Heats and lanes are from the heat sheet posted Dec 3 (9–10 session). Est. start is the event start time on the published session timeline, not her heat time. Heat order can change on deck.",
    "entriesRelaysNote": "Relays 101 (200 IM relay C) and 123 (200 Free relay C) are not on the heat sheet with her name; they are omitted until the coach confirms."
   },
   {
    "id": "cmw56w7ib012a13mupz44lma8",
    "name": "Bill Houk Holiday Classic",
-   "datesLabel": "Fri\u2013Sun, Dec 11\u201313, 2026",
+   "datesLabel": "Fri–Sun, Dec 11–13, 2026",
    "startDate": "2026-12-11",
    "endDate": "2026-12-13",
    "host": null,
@@ -1875,14 +1912,14 @@
    },
    "sessions": [
     {
-     "label": "Session 1 \u2014 1650 Free (Event 101)",
+     "label": "Session 1 — 1650 Free (Event 101)",
      "date": "2026-12-20",
      "warmup": "6:45 AM",
      "start": "7:10 AM",
      "notes": "Estimated end 9:36 AM. 6 heats, 44 swimmers."
     },
     {
-     "label": "Session 2 \u2014 500 Free (Event 102)",
+     "label": "Session 2 — 500 Free (Event 102)",
      "date": "2026-12-20",
      "warmup": null,
      "start": "10:00 AM",
@@ -1891,7 +1928,7 @@
    ],
    "eligibility": {
     "eligible": true,
-    "label": "Eligible \u2014 declared IN"
+    "label": "Eligible — declared IN"
    },
    "entry": {
     "open": true,
@@ -1902,8 +1939,8 @@
     "hostDeadlineLabel": "Mon, Dec 14, 2026, 4:00 PM ET (host receipt deadline)"
    },
    "poppy": {
-    "status": "entered",
-    "statusLabel": "Declared IN: 500 Free",
+    "status": "swam",
+    "statusLabel": "Swam: 500 Free",
     "events": [
      {
       "session": "Session 2, Sun Dec 20",
@@ -1957,7 +1994,7 @@
      "date": "2026-12-20",
      "dayLabel": "Sunday, Dec 20",
      "session": "Session 2",
-     "sessionDetail": "500 Free \u00b7 Kettering Recreation Complex",
+     "sessionDetail": "500 Free · Kettering Recreation Complex",
      "warmup": "6:45 AM",
      "start": "10:00 AM",
      "eventNumber": "102C",
@@ -1967,7 +2004,7 @@
      "lane": 3,
      "seed": "6:59.46",
      "estStart": "~10:28 AM",
-     "time": null,
+     "time": "6:59.21",
      "status": null,
      "heatLaneSource": "host draft2 heat sheet"
     }
@@ -1978,7 +2015,7 @@
   {
    "id": "cmuww8j0j0j371ookqb5fn2vz",
    "name": "2027 Mid-States",
-   "datesLabel": "Sat\u2013Sun, Jan 9\u201310, 2027",
+   "datesLabel": "Sat–Sun, Jan 9–10, 2027",
    "startDate": "2027-01-09",
    "endDate": "2027-01-10",
    "host": "Team Ohio",
@@ -1990,7 +2027,7 @@
    "sessions": [],
    "eligibility": {
     "eligible": null,
-    "label": "By Team Ohio application \u2014 top 4 Ohio swimmers per event. Only times from Sept 1, 2026 onward count. At most 6 events."
+    "label": "By Team Ohio application — top 4 Ohio swimmers per event. Only times from Sept 1, 2026 onward count. At most 6 events."
    },
    "entry": {
     "open": false,
@@ -2001,7 +2038,7 @@
    },
    "poppy": {
     "status": "info_only",
-    "statusLabel": "Info only \u2014 Team Ohio application, roughly mid-December"
+    "statusLabel": "Info only — Team Ohio application, roughly mid-December"
    },
    "flags": [
     "Same weekend as the DR Winter Invite"
@@ -2016,7 +2053,7 @@
   {
    "id": "cmuwwb6ft0fem15ok5tdb937t",
    "name": "DR Winter Invite",
-   "datesLabel": "Sat\u2013Sun, Jan 9\u201310, 2027",
+   "datesLabel": "Sat–Sun, Jan 9–10, 2027",
    "startDate": "2027-01-09",
    "endDate": "2027-01-10",
    "host": "Dayton Raiders",
@@ -2034,7 +2071,7 @@
    },
    "poppy": {
     "status": "info_only",
-    "statusLabel": "Info only \u2014 signup not open yet"
+    "statusLabel": "Info only — signup not open yet"
    },
    "flags": [
     "Same weekend as Mid-States"
@@ -2049,7 +2086,7 @@
   {
    "id": "cmuwwgprh0oag1cnd8t4lm8a7",
    "name": "WAVE Bischoff Medals Meet",
-   "datesLabel": "Fri\u2013Sun, Jan 22\u201324, 2027",
+   "datesLabel": "Fri–Sun, Jan 22–24, 2027",
    "startDate": "2027-01-22",
    "endDate": "2027-01-24",
    "host": null,
@@ -2067,7 +2104,7 @@
    },
    "poppy": {
     "status": "info_only",
-    "statusLabel": "Info only \u2014 signup not open yet"
+    "statusLabel": "Info only — signup not open yet"
    },
    "links": [
     {
@@ -2079,7 +2116,7 @@
   {
    "id": "cmuwwk3450n6w1ondx9itiquh",
    "name": "RAYS February Invite",
-   "datesLabel": "Fri\u2013Sun, Jan 29\u201331, 2027",
+   "datesLabel": "Fri–Sun, Jan 29–31, 2027",
    "startDate": "2027-01-29",
    "endDate": "2027-01-31",
    "host": null,
@@ -2097,7 +2134,7 @@
    },
    "poppy": {
     "status": "info_only",
-    "statusLabel": "Info only \u2014 signup not open yet"
+    "statusLabel": "Info only — signup not open yet"
    },
    "links": [
     {
@@ -2109,7 +2146,7 @@
   {
    "id": "cmuwwqzlh0f8c0yokr46ycrq1",
    "name": "Regional Championships",
-   "datesLabel": "Fri\u2013Sun, Feb 19\u201321, 2027",
+   "datesLabel": "Fri–Sun, Feb 19–21, 2027",
    "startDate": "2027-02-19",
    "endDate": "2027-02-21",
    "host": null,
@@ -2130,7 +2167,7 @@
    },
    "poppy": {
     "status": "info_only",
-    "statusLabel": "Info only \u2014 signup not open yet"
+    "statusLabel": "Info only — signup not open yet"
    },
    "links": [
     {
@@ -2142,7 +2179,7 @@
   {
    "id": "cmuwwy7m30n8j1ondybdtq81g",
    "name": "2027 Ohio SC State Junior Championships",
-   "datesLabel": "Thu\u2013Sun, Mar 11\u201314, 2027",
+   "datesLabel": "Thu–Sun, Mar 11–14, 2027",
    "startDate": "2027-03-11",
    "endDate": "2027-03-14",
    "host": "Ohio Swimming",
@@ -2163,7 +2200,7 @@
    },
    "poppy": {
     "status": "info_only",
-    "statusLabel": "Info only \u2014 signup not open yet"
+    "statusLabel": "Info only — signup not open yet"
    },
    "notes": "10 & under swims timed finals. The 2027 meet book with session times and the entry deadline isn't posted yet. In 2026, 10 & under swam Thu, Fri afternoon and Sat afternoon. Book lodging early.",
    "links": [
@@ -2184,7 +2221,7 @@
   {
    "id": "cmu4ijvnj0scv1cn1xyugk956",
    "name": "CSC Fall Frenzy",
-   "datesLabel": "Fri\u2013Sun, Nov 6\u20138, 2026",
+   "datesLabel": "Fri–Sun, Nov 6–8, 2026",
    "startDate": "2026-11-06",
    "endDate": "2026-11-08",
    "host": null,
@@ -2196,7 +2233,7 @@
    "sessions": [],
    "eligibility": {
     "eligible": true,
-    "label": "Eligible \u2014 she swam."
+    "label": "Eligible — she swam."
    },
    "entry": null,
    "poppy": {
@@ -2218,7 +2255,7 @@
   {
    "id": "cmu9y616c035n0xmvugltb04k",
    "name": "Payson's Journey Memorial",
-   "datesLabel": "Fri\u2013Sun, Oct 16\u201318, 2026",
+   "datesLabel": "Fri–Sun, Oct 16–18, 2026",
    "startDate": "2026-10-16",
    "endDate": "2026-10-18",
    "host": null,
@@ -2226,7 +2263,7 @@
    "sessions": [],
    "eligibility": {
     "eligible": true,
-    "label": "Eligible \u2014 she swam."
+    "label": "Eligible — she swam."
    },
    "entry": null,
    "poppy": {
@@ -2259,7 +2296,7 @@
    "sessions": [],
    "eligibility": {
     "eligible": true,
-    "label": "Eligible \u2014 she swam."
+    "label": "Eligible — she swam."
    },
    "entry": null,
    "poppy": {
@@ -2280,12 +2317,12 @@
      "url": "https://daytonraiders.captyn.com/account/meets/cmtkb9jwb00sz1olpkmym0dls"
     }
    ],
-   "notes": "\u201cWindow\u201d on 50 Back means this is her Mid-States-eligible time (lifetime best 35.77 is from March). 25 Free is a team record and is not a USA 10&U motivational event."
+   "notes": "“Window” on 50 Back means this is her Mid-States-eligible time (lifetime best 35.77 is from March). 25 Free is a team record and is not a USA 10&U motivational event."
   }
  ],
  "practices": {
   "group": "Blue",
-  "ages": "8\u201311",
+  "ages": "8–11",
   "enrolledSince": "2026-08-19",
   "timezone": "America/New_York",
   "seriesStart": "2026-11-16",
