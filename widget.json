@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T10:06:03-05:00",
-  "asOfDate": "2026-12-23",
+  "generatedAt": "2026-12-25T07:52:06-05:00",
+  "asOfDate": "2026-12-25",
   "dashboardUrl": "https://grosskc.github.io/poppy-swim/#meets",
   "swimmer": "Poppy",
   "swimmerFull": "Poppy Gawelek-Gross",
@@ -15,13 +15,45 @@
     "startDate": "2027-01-09",
     "endDate": "2027-01-10",
     "status": "upcoming",
-    "venue": "DRAC (home meet)",
-    "venueShort": "DRAC (home meet)",
-    "address": null,
-    "mapsUrl": null,
-    "sessions": [],
-    "deadline": null,
+    "venue": "Dayton Raiders Aquatic Center",
+    "venueShort": "Dayton Raiders Aquatic Center",
+    "address": "560 Grange Hall Rd, Beavercreek, OH 45430",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=560+Grange+Hall+Rd%2C+Beavercreek%2C+OH+45430",
+    "sessions": [
+      {
+        "date": "2027-01-09",
+        "dayLabel": "Saturday, Jan 9",
+        "dayShort": "Sat",
+        "label": "Saturday, Jan 9",
+        "warmup": null,
+        "start": null,
+        "deckOpens": null
+      },
+      {
+        "date": "2027-01-10",
+        "dayLabel": "Sunday, Jan 10",
+        "dayShort": "Sun",
+        "label": "Sunday, Jan 10",
+        "warmup": null,
+        "start": null,
+        "deckOpens": null
+      }
+    ],
+    "deadline": {
+      "date": "2026-12-28",
+      "label": "Mon, Dec 28, 2026, 12:00 AM ET (Captyn response window)",
+      "kind": "team",
+      "open": true,
+      "hostDeadlineLabel": "Host receipt deadline Dec 28, 2026 (no time listed). Club email: sign up before midnight on Monday, December 28."
+    },
     "days": [],
-    "events": []
+    "events": [],
+    "suggestedEvents": [
+      "100 Back",
+      "50 Back",
+      "100 Breast",
+      "50 Breast",
+      "200 IM"
+    ]
   }
 }

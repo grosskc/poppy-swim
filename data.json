@@ -28,8 +28,8 @@
    "metric": "MySwimApp Power Score",
    "source": "MySwimApp"
   },
-  "meetsAsOf": "2026-12-20T08:54:00-05:00",
-  "meetsAsOfLabel": "Dec 20, 2026, 8:54 AM ET",
+  "meetsAsOf": "2026-12-25T07:55:00-05:00",
+  "meetsAsOfLabel": "Dec 25, 2026, 7:55 AM ET",
   "swimsCheckedAt": "2026-12-07T05:53:00-05:00",
   "swims": {
    "checkedAtLabel": "Dec 7, 2026, 5:53 AM ET",
@@ -2058,28 +2058,150 @@
    "endDate": "2027-01-10",
    "host": "Dayton Raiders",
    "venue": {
-    "name": "DRAC (home meet)",
-    "address": null,
-    "mapsUrl": null
+    "name": "Dayton Raiders Aquatic Center",
+    "address": "560 Grange Hall Rd, Beavercreek, OH 45430",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=560+Grange+Hall+Rd%2C+Beavercreek%2C+OH+45430"
    },
-   "sessions": [],
-   "eligibility": null,
+   "sessions": [
+    {
+     "label": "Saturday, Jan 9",
+     "date": "2027-01-09",
+     "warmup": null,
+     "start": null
+    },
+    {
+     "label": "Sunday, Jan 10",
+     "date": "2027-01-10",
+     "warmup": null,
+     "start": null
+    }
+   ],
+   "eligibility": {
+    "eligible": true,
+    "label": "Invitational; 12 & Under events include 10 & under. Age is as of the first day of the meet."
+   },
    "entry": {
-    "open": false,
-    "deadline": null,
-    "deadlineLabel": null
+    "maxEventsLabel": "Maximum 5 individual events on Saturday and Sunday",
+    "fee": "$7 per individual event, plus $4 Ohio LSC surcharge and $12 facility fee per swimmer",
+    "deadline": "2026-12-28T00:00:00-05:00",
+    "deadlineLabel": "Mon, Dec 28, 2026, 12:00 AM ET (Captyn response window)",
+    "deadlineKind": "team",
+    "hostDeadlineLabel": "Host receipt deadline Dec 28, 2026 (no time listed). Club email: sign up before midnight on Monday, December 28.",
+    "open": true
    },
    "poppy": {
-    "status": "info_only",
-    "statusLabel": "Info only — signup not open yet"
+    "status": "undeclared",
+    "statusLabel": "Undeclared — no sessions picked",
+    "events": [],
+    "suggestedEvents": [
+     "100 Back",
+     "50 Back",
+     "100 Breast",
+     "50 Breast",
+     "200 IM"
+    ],
+    "suggestedNote": "Suggestions only, from her bests against Zones AAA and Ohio JC cuts. 100 Back is already a Zones AAA (SCY 1:13.90). 50 Back 34.57 is 0.18 s off the AAA cut of 34.39, 100 Breast 1:24.91 is 0.22 s off 1:24.69, and 50 Breast 39.27 is 0.38 s off 38.89. 200 IM is one of her stronger Ohio ranks. Captyn currently asks only for Saturday and Sunday opt in or opt out, not event picks. This meet is the same weekend as Mid-States, and selection is expected Dec 27. Kevin and the coach decide."
    },
    "flags": [
     "Same weekend as Mid-States"
    ],
    "links": [
     {
+     "label": "Meet announcement",
+     "url": "https://www.gomotionapp.com/czohlsc/UserFiles/File/Meets/2026-2027%20SC%20Season/Announcements/2027-dr-winter-invite-meet-announcement_020619.pdf"
+    },
+    {
      "label": "Captyn meet page",
-     "url": "https://daytonraiders.captyn.com/account/meets/cmuwwb6ft0fem15ok5tdb937t"
+     "url": "https://daytonraiders.captyn.com/account/meets/cmxyxm63100f61foc2ou3350h"
+    }
+   ],
+   "officialName": "2027 OH DR Dayton Raiders Winter Invite",
+   "sanction": "OH-27SC-111",
+   "notes": "Captyn declaration window opened Tue, Dec 22, 2026 at 11:42 AM ET and closes Mon, Dec 28, 2026 at 12:00 AM ET. Poppy is undeclared. Warm-up and start times are not in the meet announcement.",
+   "offeredEvents": [
+    {
+     "number": "103",
+     "name": "50 Fly",
+     "seed": "33.80"
+    },
+    {
+     "number": "107",
+     "name": "200 IM",
+     "seed": "2:41.83"
+    },
+    {
+     "number": "111",
+     "name": "50 Back",
+     "seed": "34.57"
+    },
+    {
+     "number": "115",
+     "name": "100 Breast",
+     "seed": "1:24.91"
+    },
+    {
+     "number": "121",
+     "name": "100 Free",
+     "seed": "1:11.87"
+    },
+    {
+     "number": "125",
+     "name": "50 Breast",
+     "seed": "39.27"
+    },
+    {
+     "number": "131",
+     "name": "50 Free",
+     "seed": "31.47"
+    },
+    {
+     "number": "133",
+     "name": "500 Free",
+     "seed": "6:59.21"
+    },
+    {
+     "number": "203",
+     "name": "50 Fly",
+     "seed": "33.80"
+    },
+    {
+     "number": "207",
+     "name": "200 Free",
+     "seed": "2:37.28"
+    },
+    {
+     "number": "211",
+     "name": "50 Back",
+     "seed": "34.57"
+    },
+    {
+     "number": "215",
+     "name": "100 Fly",
+     "seed": "1:24.06"
+    },
+    {
+     "number": "219",
+     "name": "100 IM",
+     "seed": "1:17.63"
+    },
+    {
+     "number": "223",
+     "name": "50 Breast",
+     "seed": "39.27"
+    },
+    {
+     "number": "227",
+     "name": "100 Back",
+     "seed": "1:13.90"
+    },
+    {
+     "number": "231",
+     "name": "50 Free",
+     "seed": "31.47"
+    },
+    {
+     "number": "233",
+     "name": "400 IM"
     }
    ]
   },
