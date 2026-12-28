@@ -9,13 +9,13 @@
   "profileUrl": "https://myswimapp.com/swimmer/140062",
   "ohioResultsUrl": "https://www.gomotionapp.com/team/czohlsc/page/meets/25-26-sc-scheduleresults",
   "captynUrl": "https://daytonraiders.captyn.com",
-  "lastChecked": "2026-12-23T10:06-05:00",
-  "lastCheckedLabel": "Dec 23, 2026, 10:06 AM ET",
+  "lastChecked": "2026-12-28T10:20-05:00",
+  "lastCheckedLabel": "Dec 28, 2026, 10:20 AM ET",
   "bestTimesAsOf": "2026-12-20",
   "bestTimesAsOfLabel": "Dec 20, 2026",
   "midStatesWindowStart": "2026-09-01",
-  "snapshotUpdated": "2026-12-23T10:06-05:00",
-  "snapshotUpdatedLabel": "Dec 23, 2026, 10:06 AM ET",
+  "snapshotUpdated": "2026-12-28T10:20-05:00",
+  "snapshotUpdatedLabel": "Dec 28, 2026, 10:20 AM ET",
   "masonMeet": {
    "name": "City of Mason November Invitational",
    "dates": "Nov 13–15, 2026",
@@ -368,7 +368,7 @@
      "of": 10471
     },
     "usa": {
-     "rank": 915
+     "rank": 926
     }
    }
   },
@@ -389,7 +389,7 @@
      "of": 6409
     },
     "usa": {
-     "rank": 1268
+     "rank": 1295
     }
    }
   },
@@ -410,7 +410,7 @@
      "of": 2207
     },
     "usa": {
-     "rank": 1029
+     "rank": 1039
     }
    }
   },
@@ -425,7 +425,7 @@
     "ohio": null,
     "centralZone": null,
     "usa": {
-     "rank": 655
+     "rank": 657
     }
    }
   },
@@ -440,7 +440,7 @@
     "ohio": null,
     "centralZone": null,
     "usa": {
-     "rank": 241
+     "rank": 248
     }
    }
   },
@@ -461,7 +461,7 @@
      "of": 4046
     },
     "usa": {
-     "rank": 169
+     "rank": 171
     }
    }
   },
@@ -482,7 +482,7 @@
      "of": 6004
     },
     "usa": {
-     "rank": 267
+     "rank": 273
     }
    }
   },
@@ -497,7 +497,7 @@
     "ohio": null,
     "centralZone": null,
     "usa": {
-     "rank": 201
+     "rank": 203
     }
    }
   },
@@ -518,7 +518,7 @@
      "of": 4477
     },
     "usa": {
-     "rank": 420
+     "rank": 425
     }
    }
   },
@@ -539,7 +539,7 @@
      "of": 1023
     },
     "usa": {
-     "rank": 750
+     "rank": 757
     }
    }
   },
@@ -560,7 +560,7 @@
      "of": 4232
     },
     "usa": {
-     "rank": 429
+     "rank": 442
     }
    }
   },
@@ -581,7 +581,7 @@
      "of": 1300
     },
     "usa": {
-     "rank": 204
+     "rank": 206
     }
    }
   },
@@ -602,7 +602,7 @@
      "of": 4310
     },
     "usa": {
-     "rank": 486
+     "rank": 482
     }
    }
   },
@@ -623,7 +623,7 @@
      "of": 3439
     },
     "usa": {
-     "rank": 591
+     "rank": 586
     }
    }
   },
@@ -638,7 +638,7 @@
     "ohio": null,
     "centralZone": null,
     "usa": {
-     "rank": 109
+     "rank": 108
     }
    }
   },
@@ -659,7 +659,7 @@
      "of": 2650
     },
     "usa": {
-     "rank": 85
+     "rank": 84
     }
    }
   },
@@ -695,7 +695,7 @@
      "of": 2371
     },
     "usa": {
-     "rank": 285
+     "rank": 281
     }
    }
   },
@@ -716,7 +716,7 @@
      "of": 943
     },
     "usa": {
-     "rank": 430
+     "rank": 427
     }
    }
   },
