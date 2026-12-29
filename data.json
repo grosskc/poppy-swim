@@ -28,8 +28,8 @@
    "metric": "MySwimApp Power Score",
    "source": "MySwimApp"
   },
-  "meetsAsOf": "2026-12-25T07:55:00-05:00",
-  "meetsAsOfLabel": "Dec 25, 2026, 7:55 AM ET",
+  "meetsAsOf": "2026-12-29T07:58-05:00",
+  "meetsAsOfLabel": "Dec 29, 2026, 7:58 AM ET",
   "swimsCheckedAt": "2026-12-07T05:53:00-05:00",
   "swims": {
    "checkedAtLabel": "Dec 7, 2026, 5:53 AM ET",
@@ -2086,12 +2086,12 @@
     "deadline": "2026-12-28T00:00:00-05:00",
     "deadlineLabel": "Mon, Dec 28, 2026, 12:00 AM ET (Captyn response window)",
     "deadlineKind": "team",
-    "hostDeadlineLabel": "Host receipt deadline Dec 28, 2026 (no time listed). Club email: sign up before midnight on Monday, December 28.",
-    "open": true
+    "hostDeadlineLabel": "Host receipt deadline Dec 28, 2026 (no time listed). Club email Dec 22: sign up before midnight on Monday, December 28. Club email Dec 28 from Coach Andrew Kramer: Entries are due today at 12 noon.",
+    "open": false
    },
    "poppy": {
     "status": "undeclared",
-    "statusLabel": "Undeclared — no sessions picked",
+    "statusLabel": "Undeclared — response window closed",
     "events": [],
     "suggestedEvents": [
      "100 Back",
@@ -2117,7 +2117,7 @@
    ],
    "officialName": "2027 OH DR Dayton Raiders Winter Invite",
    "sanction": "OH-27SC-111",
-   "notes": "Captyn declaration window opened Tue, Dec 22, 2026 at 11:42 AM ET and closes Mon, Dec 28, 2026 at 12:00 AM ET. Poppy is undeclared. Warm-up and start times are not in the meet announcement.",
+   "notes": "Captyn declaration window opened Tue, Dec 22, 2026 at 11:42 AM ET. As of Dec 29, 2026 the Captyn page says \"Response window is closed\" and Poppy is still Undeclared. Coach Andrew Kramer's Dec 28 email said entries were due that day at 12 noon, and that the Jan 9–10 home meet is trying a different lineup: normal events each day, plus the 50s of stroke each day. No psych sheet, timeline, warm-ups, heat sheet, or results are posted on Captyn. Warm-up and start times are not in the meet announcement.",
    "offeredEvents": [
     {
      "number": "103",

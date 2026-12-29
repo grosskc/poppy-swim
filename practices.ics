@@ -33,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · DRAC
 DTSTART;TZID=America/New_York:20261116T172000
 DTEND;TZID=America/New_York:20261116T185000
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-monday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -53,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · DRAC
 DTSTART;TZID=America/New_York:20261117T165000
 DTEND;TZID=America/New_York:20261117T182000
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-tuesday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -73,7 +73,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Wright State
 DTSTART;TZID=America/New_York:20261118T180000
 DTEND;TZID=America/New_York:20261118T193000
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-wednesday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -94,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · DRAC
 DTSTART;TZID=America/New_York:20261119T173000
 DTEND;TZID=America/New_York:20261119T190000
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-thursday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -114,7 +114,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Wright State
 DTSTART;TZID=America/New_York:20261120T180000
 DTEND;TZID=America/New_York:20261120T193000
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-friday@poppy-swim.grosskc.github.io
 SEQUENCE:0
 RRULE:FREQ=WEEKLY
@@ -135,7 +135,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261125T101500
 DTEND;TZID=America/New_York:20261125T114500
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-wednesday-20261125@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -150,7 +150,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261127T101500
 DTEND;TZID=America/New_York:20261127T114500
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-friday-20261127@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -165,7 +165,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261221T123000
 DTEND;TZID=America/New_York:20261221T140000
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-monday-20261221@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -181,7 +181,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261222T123000
 DTEND;TZID=America/New_York:20261222T140000
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-tuesday-20261222@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -197,7 +197,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261223T123000
 DTEND;TZID=America/New_York:20261223T140000
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-wednesday-20261223@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -213,7 +213,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261228T123000
 DTEND;TZID=America/New_York:20261228T140000
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-monday-20261228@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -229,7 +229,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261229T123000
 DTEND;TZID=America/New_York:20261229T140000
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-tuesday-20261229@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -245,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261230T123000
 DTEND;TZID=America/New_York:20261230T140000
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-wednesday-20261230@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -261,7 +261,7 @@ BEGIN:VEVENT
 SUMMARY:Swim practice (Blue) · Location TBC
 DTSTART;TZID=America/New_York:20261231T121500
 DTEND;TZID=America/New_York:20261231T134500
-DTSTAMP:20261225T125207Z
+DTSTAMP:20261229T125812Z
 UID:practice-blue-thursday-20261231@poppy-swim.grosskc.github.io
 SEQUENCE:0
 CATEGORIES:Practice
@@ -320,9 +320,9 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: Little Elves
 DTSTART;TZID=America/New_York:20261206T081500
 DTEND;TZID=America/New_York:20261206T121500
-DTSTAMP:2026-12-25 12:52:07+00:00
+DTSTAMP:2026-12-29 12:58:12+00:00
 UID:meet-cmw57c22t01b015obb85d0rko@poppy-swim
-SEQUENCE:14
+SEQUENCE:15
 CATEGORIES:Meet
 CLASS:PUBLIC
 DESCRIPTION:Swam\n\nEvents:\nSession 1\, Sun Dec 6: 100 Breast (111)\, 50 
@@ -378,9 +378,9 @@ SUMMARY:Poppy meet: 2026 OH VDC SW Dayton WAVE (Virtual Distance Challenge
  )
 DTSTART;TZID=America/New_York:20261220T064500
 DTEND;TZID=America/New_York:20261220T104500
-DTSTAMP:2026-12-25 12:52:07+00:00
+DTSTAMP:2026-12-29 12:58:12+00:00
 UID:meet-cmuwxawbe0fas0yok1m1fqbu3@poppy-swim
-SEQUENCE:9
+SEQUENCE:10
 CATEGORIES:Meet
 CLASS:PUBLIC
 DESCRIPTION:Swam: 500 Free\n\nEvents:\nSession 2\, Sun Dec 20: 500 Free (1
@@ -433,50 +433,35 @@ BEGIN:VEVENT
 SUMMARY:Poppy meet: DR Winter Invite
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
-DTSTAMP:2026-12-25 12:52:07+00:00
+DTSTAMP:2026-12-29 12:58:12+00:00
 UID:meet-cmuwwb6ft0fem15ok5tdb937t@poppy-swim
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Meet
 CLASS:PUBLIC
-DESCRIPTION:Undeclared — no sessions picked\n\nSession times:\nSaturday
- \, Jan 9 · 2027-01-09\nSunday\, Jan 10 · 2027-01-10\n\nEntry deadline: M
- on\, Dec 28\, 2026\, 12:00 AM ET (Captyn response window)\; Host receipt d
- eadline Dec 28\, 2026 (no time listed). Club email: sign up before midnigh
- t on Monday\, December 28..\n\nFee: $7 per individual event\, plus $4 Ohio
-  LSC surcharge and $12 facility fee per swimmer.\n\nMaximum 5 individual e
- vents on Saturday and Sunday.\n\nNote: Same weekend as Mid-States.\n\nCapt
- yn declaration window opened Tue\, Dec 22\, 2026 at 11:42 AM ET and closes
-  Mon\, Dec 28\, 2026 at 12:00 AM ET. Poppy is undeclared. Warm-up and star
- t times are not in the meet announcement.\n\nMeet announcement: https://ww
- w.gomotionapp.com/czohlsc/UserFiles/File/Meets/2026-2027%20SC%20Season/Ann
- ouncements/2027-dr-winter-invite-meet-announcement_020619.pdf\nCaptyn meet
-  page: https://daytonraiders.captyn.com/account/meets/cmxyxm63100f61foc2ou
- 3350h\nFamily dashboard: https://grosskc.github.io/poppy-swim/
+DESCRIPTION:Undeclared — response window closed\n\nSession times:\nSatur
+ day\, Jan 9 · 2027-01-09\nSunday\, Jan 10 · 2027-01-10\n\nEntry deadline
+ : Mon\, Dec 28\, 2026\, 12:00 AM ET (Captyn response window)\; Host receip
+ t deadline Dec 28\, 2026 (no time listed). Club email Dec 22: sign up befo
+ re midnight on Monday\, December 28. Club email Dec 28 from Coach Andrew K
+ ramer: Entries are due today at 12 noon..\n\nFee: $7 per individual event
+ \, plus $4 Ohio LSC surcharge and $12 facility fee per swimmer.\n\nMaximum
+  5 individual events on Saturday and Sunday.\n\nNote: Same weekend as Mid-
+ States.\n\nCaptyn declaration window opened Tue\, Dec 22\, 2026 at 11:42 A
+ M ET. As of Dec 29\, 2026 the Captyn page says "Response window is closed"
+  and Poppy is still Undeclared. Coach Andrew Kramer's Dec 28 email said en
+ tries were due that day at 12 noon\, and that the Jan 9–10 home meet is 
+ trying a different lineup: normal events each day\, plus the 50s of stroke
+  each day. No psych sheet\, timeline\, warm-ups\, heat sheet\, or results 
+ are posted on Captyn. Warm-up and start times are not in the meet announce
+ ment.\n\nMeet announcement: https://www.gomotionapp.com/czohlsc/UserFiles/
+ File/Meets/2026-2027%20SC%20Season/Announcements/2027-dr-winter-invite-mee
+ t-announcement_020619.pdf\nCaptyn meet page: https://daytonraiders.captyn.
+ com/account/meets/cmxyxm63100f61foc2ou3350h\nFamily dashboard: https://gro
+ sskc.github.io/poppy-swim/
 LOCATION:Dayton Raiders Aquatic Center\, 560 Grange Hall Rd\, Beavercreek
  \, OH 45430
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-URL:https://daytonraiders.captyn.com/account/meets/cmxyxm63100f61foc2ou335
- 0h
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Poppy meet entry deadline: DR Winter Invite
-DTSTART;TZID=America/New_York:20261228T000000
-DTEND;TZID=America/New_York:20261228T000000
-DTSTAMP:20261225T125207Z
-UID:meet-cmuwwb6ft0fem15ok5tdb937t-deadline@poppy-swim
-SEQUENCE:0
-CATEGORIES:Meet deadline
-CLASS:PUBLIC
-DESCRIPTION:Undeclared — no sessions picked\n\nMon\, Dec 28\, 2026\, 12:
- 00 AM ET (Captyn response window).\n\nFee: $7 per individual event\, plus 
- $4 Ohio LSC surcharge and $12 facility fee per swimmer.\n\nCaptyn meet pag
- e: https://daytonraiders.captyn.com/account/meets/cmxyxm63100f61foc2ou3350
- h\n\nFamily dashboard: https://grosskc.github.io/poppy-swim/
-LOCATION:Dayton Raiders Aquatic Center\, 560 Grange Hall Rd\, Beavercreek
- \, OH 45430
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
 URL:https://daytonraiders.captyn.com/account/meets/cmxyxm63100f61foc2ou335
  0h
 END:VEVENT

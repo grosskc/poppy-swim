@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T10:12:16-05:00",
-  "asOfDate": "2026-12-28",
+  "generatedAt": "2026-12-29T07:58:12-05:00",
+  "asOfDate": "2026-12-29",
   "dashboardUrl": "https://grosskc.github.io/poppy-swim/#meets",
   "swimmer": "Poppy",
   "swimmerFull": "Poppy Gawelek-Gross",
@@ -43,8 +43,8 @@
       "date": "2026-12-28",
       "label": "Mon, Dec 28, 2026, 12:00 AM ET (Captyn response window)",
       "kind": "team",
-      "open": true,
-      "hostDeadlineLabel": "Host receipt deadline Dec 28, 2026 (no time listed). Club email: sign up before midnight on Monday, December 28."
+      "open": false,
+      "hostDeadlineLabel": "Host receipt deadline Dec 28, 2026 (no time listed). Club email Dec 22: sign up before midnight on Monday, December 28. Club email Dec 28 from Coach Andrew Kramer: Entries are due today at 12 noon."
     },
     "days": [],
     "events": [],
