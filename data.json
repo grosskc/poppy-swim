@@ -28,8 +28,8 @@
    "metric": "MySwimApp Power Score",
    "source": "MySwimApp"
   },
-  "meetsAsOf": "2026-12-29T07:58-05:00",
-  "meetsAsOfLabel": "Dec 29, 2026, 7:58 AM ET",
+  "meetsAsOf": "2027-01-01T07:54-05:00",
+  "meetsAsOfLabel": "Jan 1, 2027, 7:54 AM ET",
   "swimsCheckedAt": "2026-12-07T05:53:00-05:00",
   "swims": {
    "checkedAtLabel": "Dec 7, 2026, 5:53 AM ET",
@@ -2020,11 +2020,30 @@
    "endDate": "2027-01-10",
    "host": "Team Ohio",
    "venue": {
-    "name": "IUPUI, Indianapolis",
-    "address": null,
-    "mapsUrl": null
+    "name": "IU Natatorium, Indianapolis",
+    "address": "901 W. New York Street, Indianapolis, IN 46202",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=901+W.+New+York+Street%2C+Indianapolis%2C+IN+46202"
    },
-   "sessions": [],
+   "sessions": [
+    {
+     "label": "Friday, Jan 8",
+     "date": "2027-01-08",
+     "warmup": "5:00–8:00 PM",
+     "start": null
+    },
+    {
+     "label": "Saturday, Jan 9",
+     "date": "2027-01-09",
+     "warmup": "10:00–11:15 AM",
+     "start": "11:45 AM"
+    },
+    {
+     "label": "Sunday, Jan 10",
+     "date": "2027-01-10",
+     "warmup": "7:30–8:30 AM",
+     "start": "8:40 AM"
+    }
+   ],
    "eligibility": {
     "eligible": null,
     "label": "By Team Ohio application — top 4 Ohio swimmers per event. Only times from Sept 1, 2026 onward count. At most 6 events."
@@ -2032,23 +2051,57 @@
    "entry": {
     "open": false,
     "deadline": null,
-    "deadlineLabel": "Applications roughly mid-December",
+    "deadlineLabel": "Application deadline was Mon, Dec 21, 2026, 11:59 PM ET; acceptance and payment were due Tue, Dec 29, 2026, 5:00 PM ET",
     "deadlineKind": "soft",
     "signupPath": "Applied through Team Ohio, not as a Dayton Raiders team entry."
    },
    "poppy": {
-    "status": "info_only",
-    "statusLabel": "Info only — Team Ohio application, roughly mid-December"
+    "status": "entered",
+    "statusLabel": "On the 2027 Team Ohio roster",
+    "events": [
+     {
+      "session": "Relays",
+      "items": [
+       "200 Medley Relay B, position 2"
+      ]
+     }
+    ],
+    "note": "The Dec 31, 2026 Team Ohio roster lists Gawelek-Gross, Poppy — DR-Dayton Raiders. The relay sheet lists Poppy Mary Gawelek-Gross (10) in position 2 of Event 35, Girl 10 & Under 200 Medley Relay, Relay Team B (seed 2:11.78Y). Individual events are not listed on the roster or relay sheet. Psych sheets and heat sheets are not posted. Heats and lanes are TBA."
    },
    "flags": [
     "Same weekend as the DR Winter Invite"
    ],
    "links": [
     {
+     "label": "2027 Team Roster",
+     "url": "https://www.gomotionapp.com/ohlsczone/UserFiles/File/Midstates/2027/2027-midstates-team-roster_041026.pdf"
+    },
+    {
+     "label": "2027 Mid-States Relays",
+     "url": "https://www.gomotionapp.com/ohlsczone/UserFiles/File/Midstates/2027/relays-team-ohio-mid-states-meet-2027_002968.pdf"
+    },
+    {
+     "label": "Team Ohio Itinerary",
+     "url": "https://www.gomotionapp.com/ohlsczone/UserFiles/File/Midstates/2027/2027-itinerary---team-ohio_034754.pdf"
+    },
+    {
+     "label": "Weekend Schedule",
+     "url": "https://www.gomotionapp.com/ohlsczone/UserFiles/File/Midstates/2027/2027-mid-states-weekend-schedule_023626.pdf"
+    },
+    {
+     "label": "Meet Information",
+     "url": "https://www.gomotionapp.com/ohlsczone/UserFiles/File/Midstates/2027/2027-mid-statesmeetannouncement-version-5-0-on-12-16-2026_068784.pdf"
+    },
+    {
+     "label": "Important Info and Links",
+     "url": "https://www.gomotionapp.com/team/ohlsczone/page/midstates-info/links-for-team-ohio-2026"
+    },
+    {
      "label": "Captyn meet page",
      "url": "https://daytonraiders.captyn.com/account/meets/cmuww8j0j0j371ookqb5fn2vz"
     }
-   ]
+   ],
+   "notes": "Team Ohio posted the 2027 roster and relay list on Dec 31, 2026. Poppy is on the roster and on Relay Team B. The Team Ohio itinerary labels the competition days Saturday, January 4th and Sunday, January 5th; the weekend schedule gives the correct dates, Saturday, January 9 and Sunday, January 10, 2027. The itinerary says a formal timeline will be communicated later. Psych sheets, timeline, and heat sheets are not posted. Friday warm-up is the general warm-up window from the weekend schedule."
   },
   {
    "id": "cmuwwb6ft0fem15ok5tdb937t",
@@ -2241,29 +2294,62 @@
    "datesLabel": "Fri–Sun, Jan 29–31, 2027",
    "startDate": "2027-01-29",
    "endDate": "2027-01-31",
-   "host": null,
+   "host": "Mason Manta Rays",
    "venue": {
-    "name": "Mason, OH",
-    "address": null,
-    "mapsUrl": null
+    "name": "Mason Municipal Aquatic Center",
+    "address": "6249 Mason Montgomery Rd, Mason, OH 45040",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=6249+Mason+Montgomery+Rd%2C+Mason%2C+OH+45040"
    },
-   "sessions": [],
-   "eligibility": null,
+   "sessions": [
+    {
+     "label": "Friday, Jan 29",
+     "date": "2027-01-29",
+     "warmup": "4:00 PM",
+     "start": "5:00 PM"
+    },
+    {
+     "label": "Saturday, Jan 30",
+     "date": "2027-01-30",
+     "warmup": "9:00 AM",
+     "start": "10:00 AM"
+    },
+    {
+     "label": "Sunday, Jan 31",
+     "date": "2027-01-31",
+     "warmup": "9:00 AM",
+     "start": "10:00 AM"
+    }
+   ],
+   "eligibility": {
+    "eligible": null,
+    "label": "Closed invitational, timed finals. Swimmers may swim a maximum of 4 individual events per day."
+   },
    "entry": {
     "open": false,
-    "deadline": null,
-    "deadlineLabel": null
+    "deadline": "2027-01-15T12:00:00-05:00",
+    "deadlineLabel": "Fri, Jan 15, 2027, 12:00 PM (host entry deadline)",
+    "deadlineKind": "host",
+    "hostDeadlineLabel": "Host entries open Mon, Jan 11, 2027, 12:00 PM and are due Fri, Jan 15, 2027, 12:00 PM. Captyn still says signup will open later, as of Jan 1, 2027.",
+    "maxEventsLabel": "Maximum 4 individual events per day",
+    "fee": "$7 per individual event, $10 per relay, plus $4 Ohio LSC surcharge and $12 facility fee per swimmer"
    },
    "poppy": {
     "status": "info_only",
-    "statusLabel": "Info only — signup not open yet"
+    "statusLabel": "Info only — Captyn signup not open yet"
    },
    "links": [
+    {
+     "label": "Meet announcement",
+     "url": "https://www.gomotionapp.com/czohlsc/UserFiles/File/Meets/2026-2027%20SC%20Season/Announcements/2027-rays-january-closed-invitational-meet-announcement_027289.pdf"
+    },
     {
      "label": "Captyn meet page",
      "url": "https://daytonraiders.captyn.com/account/meets/cmuwwk3450n6w1ondx9itiquh"
     }
-   ]
+   ],
+   "officialName": "2027 City of Mason January Invitational",
+   "sanction": "OH-27SC-127",
+   "notes": "Ohio Swimming posted the meet announcement on Dec 30, 2026. The announcement title is 2027 City of Mason January Invitational, hosted by Mason Manta Rays, Jan 29–31, 2027. Captyn lists this meet as 2027 RAYS Feb Invite."
   },
   {
    "id": "cmuwwqzlh0f8c0yokr46ycrq1",
